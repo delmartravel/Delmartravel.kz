@@ -57,13 +57,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: `try{const s=localStorage.getItem('theme');const t=s==='dark'||s==='light'?s:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';const r=document.documentElement;r.classList.toggle('dark',t==='dark');r.dataset.theme=t;r.style.colorScheme=t}catch{}` }} />
         <link rel="stylesheet" href="/assets/vendor/bootstrap-icons/bootstrap-icons.min.css" />
-        <Script id="openai-ads-pixel" strategy="afterInteractive">
-          {`!function(w,d,s,u){w.oaiq=w.oaiq||function(){(w.oaiq.q=w.oaiq.q||[]).push(arguments)};var f=d.getElementsByTagName(s),j=d.createElement(s);j.async=true;j.src=u;f.parentNode.insertBefore(j,f)}(window,document,"script","https://oai.com");oaiq("init","ds_01kb9t0d2f0f8a0065y1651z1c");oaiq("measure","page_view");`}
-        </Script>
       </head>
       <body>
         <RippleProvider />
         {children}
+        <Script id="openai-ads-init" strategy="afterInteractive">
+          {`window.oaiq=window.oaiq||function(){(window.oaiq.q=window.oaiq.q||[]).push(arguments)};oaiq("init","ds_01kb9t0d2f0f8a0065y1651z1c");oaiq("measure","page_view");`}
+        </Script>
+        <Script src="https://oai.com" strategy="afterInteractive" />
         <Script id="openai-ads-whatsapp-tracker" strategy="afterInteractive">
           {`document.addEventListener('click',function(e){var l=e.target&&e.target.closest?e.target.closest('a'):null;if(l&&l.href&&(l.href.indexOf('wa.me')!==-1||l.href.indexOf('whatsapp.com')!==-1)){if(typeof oaiq==='function'){oaiq('measure','lead_created',{type:'customer_action'})}}});`}
         </Script>
