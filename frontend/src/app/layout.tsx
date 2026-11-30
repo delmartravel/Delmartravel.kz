@@ -62,9 +62,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <RippleProvider />
         {children}
         <Script id="openai-ads-init" strategy="afterInteractive">
-          {`window.oaiq=window.oaiq||function(){(window.oaiq.q=window.oaiq.q||[]).push(arguments)};oaiq("init","ds_01kb9t0d2f0f8a0065y1651z1c");oaiq("measure","page_view");`}
+          {`window.oaiq=window.oaiq||function(){(window.oaiq.q=window.oaiq.q||[]).push(arguments)};window.oaiq.q=window.oaiq.q||[];oaiq("init",{pixelId:"RJnGKtVPdQGL9Fv4uPzzxC"});oaiq("measure","page_viewed",{type:"contents"});`}
         </Script>
-        <Script src="https://oai.com" strategy="afterInteractive" />
+        <Script src="https://bzrcdn.openai.com/sdk/oaiq.min.js" strategy="afterInteractive" />
         <Script id="openai-ads-whatsapp-tracker" strategy="afterInteractive">
           {`document.addEventListener('click',function(e){var l=e.target&&e.target.closest?e.target.closest('a'):null;if(l&&l.href&&(l.href.indexOf('wa.me')!==-1||l.href.indexOf('whatsapp.com')!==-1)){if(typeof oaiq==='function'){oaiq('measure','lead_created',{type:'customer_action'})}}});`}
         </Script>
