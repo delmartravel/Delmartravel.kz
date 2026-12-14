@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 
-import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
+import { companyNavigation } from "@/features/company/navigation";
 import { WhatsAppIcon } from "./whatsapp-icon";
+import { TourSearchNotice } from "./tour-search-notice";
 
 const languages = ["RU", "KZ", "EN"] as const;
 
@@ -29,7 +30,21 @@ export function MobileMenu() {
     closeButtonRef.current?.focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (document.querySelector(".tour-search-notice[open]")) return;
       if (event.key === "Escape") setIsOpen(false);
+      if (event.key === "Tab") {
+        const drawer = document.getElementById("home-mobile-drawer");
+        const focusable = drawer ? Array.from(drawer.querySelectorAll<HTMLElement>('a[href], button, summary')).filter((element) => element.getClientRects().length > 0 && !element.hasAttribute("disabled")) : [];
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first?.focus();
+        }
+      }
     };
 
     window.addEventListener("keydown", handleKeyDown);
@@ -57,7 +72,7 @@ export function MobileMenu() {
       </button>
 
       {isMounted && createPortal(
-        <div className={`home-mobile-menu${isOpen ? " is-open" : ""}`} aria-hidden={!isOpen}>
+        <div className={`home-mobile-menu${isOpen ? " is-open" : ""}`} aria-hidden={!isOpen} inert={!isOpen}>
           <button className="home-mobile-menu__overlay" type="button" aria-label="Закрыть меню" onClick={close} />
           <aside id="home-mobile-drawer" className="home-mobile-menu__drawer" role="dialog" aria-modal="true" aria-label="Навигация">
             <div className="home-mobile-menu__top">
@@ -69,10 +84,19 @@ export function MobileMenu() {
 
             <nav className="home-mobile-menu__nav" aria-label="Мобильная навигация">
               <Link href="/" onClick={close}>Главная</Link>
-              <Link href="/#why-us" prefetch={false} onClick={close}>Почему мы</Link>
               <Link href="/#formats" prefetch={false} onClick={close}>Направления</Link>
-              <Link href="/pages/search/index.html" onClick={close}>Поиск тура</Link>
-              <Link href="/#contacts" prefetch={false} onClick={close}>Контакты</Link>
+              <TourSearchNotice mobile />
+              <TourSearchNotice mobile label="Экскурсии" />
+              <details className="home-mobile-menu__company">
+                <summary>О нас</summary>
+                <div className="home-mobile-menu__company-links">
+                  {companyNavigation.map(({ id, label, href }) => (
+                    <Link key={id} href={href} prefetch={false} onClick={close}>
+                      {label}
+                    </Link>
+                  ))}
+                </div>
+              </details>
               <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" onClick={close}>
                 <WhatsAppIcon />
                 <span>WhatsApp</span>
@@ -80,10 +104,6 @@ export function MobileMenu() {
             </nav>
 
             <div className="home-mobile-menu__footer">
-              <div className="home-mobile-menu__theme-row">
-                <span>Тема</span>
-                <AnimatedThemeToggler className="home-mobile-menu__theme-toggle" duration={520} aria-label="Сменить тему" />
-              </div>
               <div className="home-mobile-menu__languages" aria-label="Выбор языка">
                 {languages.map((item) => (
                   <button
@@ -97,6 +117,7 @@ export function MobileMenu() {
                   </button>
                 ))}
               </div>
+              <LanguageSwitch />
             </div>
           </aside>
         </div>,
@@ -105,3 +126,4 @@ export function MobileMenu() {
     </>
   );
 }
+import { LanguageSwitch } from "@/i18n/language-switch";

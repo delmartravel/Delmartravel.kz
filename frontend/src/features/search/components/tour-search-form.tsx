@@ -40,7 +40,7 @@ export function TourSearchForm({ onSearch, progressive = false, dataSource = {} 
   const [issues, setIssues] = useState<SearchRequestIssue[]>([]);
   const { data: apiData, status: apiStatus } = useTourvisorData(state);
   const source = { ...apiData, ...dataSource };
-
+  useSearchLanguageTransfer(state, setState);
   const departureCities = source.departureCities ?? [];
   const countries = source.countries ?? [];
   const regions = source.regions?.filter((region) => state.countryId === null || region.countryId === state.countryId) ?? [];
@@ -172,3 +172,4 @@ function SelectField({ label, valueLabel, activePanel, openPanel, panel, childre
 function SingleOptionPanel({ options, value, onSelect }: { options: SearchOption[]; value: number | null; onSelect: (id: number) => void }) { return <div className="tour-search-select-options">{options.map((option) => <button className={`tour-search-select-option${value === option.id ? " is-selected" : ""}`} type="button" role="option" aria-selected={value === option.id} key={option.id} onClick={() => onSelect(option.id)}>{option.name}</button>)}</div>; }
 function MultiOptionPanel({ options, values, onToggle }: { options: SearchOption[]; values: number[]; onToggle: (id: number) => void }) { return <div className="tour-search-select-options">{options.map((option) => <button className={`tour-search-select-option${values.includes(option.id) ? " is-selected" : ""}`} type="button" role="option" aria-selected={values.includes(option.id)} key={option.id} onClick={() => onToggle(option.id)}>{option.name}</button>)}</div>; }
 function StarField({ value, onChange }: { value: number | null; onChange: (value: number | null) => void }) { const [hover, setHover] = useState<number | null>(null); return <div className="tour-search-select tour-search-star-field" role="group" aria-label="Класс отеля"><span>Класс отеля</span><div className={`tour-search-stars${value ? " is-filling" : ""}`} data-value={value ?? undefined} data-hover={hover ?? undefined} onMouseLeave={() => setHover(null)}>{[1, 2, 3, 4, 5].map((star) => <button className="tour-search-star" key={star} type="button" aria-label={`${star} звезда`} aria-pressed={value === star} onMouseEnter={() => setHover(star)} onFocus={() => setHover(star)} onBlur={() => setHover(null)} onClick={() => onChange(value === star ? null : star)}><span aria-hidden="true">★</span></button>)}</div></div>; }
+import { useSearchLanguageTransfer } from "@/i18n/use-search-language-transfer";

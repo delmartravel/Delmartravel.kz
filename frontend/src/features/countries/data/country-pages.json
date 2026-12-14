@@ -1391,7 +1391,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-turkey-decor-section": ""
           },
           "children": [
@@ -2530,7 +2530,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             },
@@ -3814,7 +3814,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -5016,7 +5016,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             },
@@ -5280,7 +5280,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights"
+            "class": "country-section country-sights country-landmarks"
           },
           "children": [
             {
@@ -5355,6 +5355,17 @@
                   },
                   "children": [
                     {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/emirates/uae-emirate-dubai.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
                       "type": "text",
                       "value": "\n          "
                     },
@@ -5416,6 +5427,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/emirates/uae-emirate-fujairah.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "text",
                       "value": "\n          "
@@ -5479,6 +5501,17 @@
                   },
                   "children": [
                     {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/emirates/uae-emirate-ras-al-khaimah.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
                       "type": "text",
                       "value": "\n          "
                     },
@@ -5540,6 +5573,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/experiences/uae-experience-shopping-gastronomy.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "text",
                       "value": "\n          "
@@ -5603,6 +5647,17 @@
                   },
                   "children": [
                     {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/emirates/uae-emirate-sharjah.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
                       "type": "text",
                       "value": "\n          "
                     },
@@ -5664,6 +5719,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/uae/experiences/uae-experience-theme-parks.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "text",
                       "value": "\n          "
@@ -6510,7 +6576,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights uae-experiences",
+            "class": "country-section country-sights uae-experiences country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -7762,7 +7828,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             },
@@ -8061,7 +8127,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights maldives-why",
+            "class": "country-section country-sights maldives-why country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -9482,7 +9548,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -10624,7 +10690,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             },
@@ -10886,7 +10952,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -10950,6 +11016,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/regions/thailand-region-krabi.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -10986,6 +11063,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/regions/thailand-region-koh-samui.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -11026,6 +11114,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/regions/thailand-region-pattaya.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -11062,6 +11161,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/sights/thailand-sight-chiang-mai.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -11102,6 +11212,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/regions/thailand-region-khao-lak.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -11138,6 +11259,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/thailand/sights/thailand-sight-phang-nga.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -11703,7 +11835,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -12485,7 +12617,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }
@@ -12743,7 +12875,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -12807,6 +12939,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/regions/vietnam-region-nha-trang.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -12843,6 +12986,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/regions/vietnam-region-phu-quoc.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -12883,6 +13037,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/regions/vietnam-region-da-nang.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -12919,6 +13084,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/sights/vietnam-sight-hoi-an.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -12959,6 +13135,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/vietnam-hero-ninh-binh.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -12995,6 +13182,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/vietnam/regions/vietnam-region-cam-ranh.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -13538,7 +13736,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -14320,7 +14518,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }
@@ -14578,7 +14776,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -14642,6 +14840,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/regions/sri-lanka-region-bentota.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -14678,6 +14887,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/sri-lanka-hero-nine-arch-bridge.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -14718,6 +14938,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/sights/sri-lanka-sight-kandy.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -14754,6 +14985,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/sights/sri-lanka-sight-national-parks.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -14794,6 +15036,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/regions/sri-lanka-region-trincomalee.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -14830,6 +15083,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/sri-lanka/regions/sri-lanka-region-unawatuna.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -15384,7 +15648,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -16166,7 +16430,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }
@@ -16392,7 +16656,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -16456,6 +16720,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/regions/qatar-region-west-bay.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -16492,6 +16767,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/regions/qatar-region-beach-resort.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -16532,6 +16818,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/sights/qatar-sight-corniche.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -16568,6 +16865,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/regions/qatar-region-old-doha.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -16608,6 +16916,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/regions/qatar-region-the-pearl.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -16644,6 +16963,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/qatar/regions/qatar-region-katara-lusail.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -17187,7 +17517,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -17969,7 +18299,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }
@@ -18195,7 +18525,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -18259,6 +18589,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/china-hero-great-wall.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -18295,6 +18636,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/regions/china-region-beijing.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -18335,6 +18687,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/regions/china-region-shanghai.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -18371,6 +18734,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/regions/china-region-hainan-sanya.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -18411,6 +18785,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/regions/china-region-zhangjiajie.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -18447,6 +18832,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/china/regions/china-region-guangzhou-shenzhen.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -19002,7 +19398,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights"
+            "class": "country-section country-sights country-landmarks"
           },
           "children": [
             {
@@ -19783,7 +20179,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }
@@ -20009,7 +20405,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights"
+            "class": "country-section country-sights country-landmarks"
           },
           "children": [
             {
@@ -20072,6 +20468,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/regions/georgia-region-batumi.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -20108,6 +20515,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/regions/georgia-region-kakheti.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -20148,6 +20566,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/regions/georgia-region-tbilisi.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -20184,6 +20613,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/sights/georgia-sight-mtskheta.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -20224,6 +20664,17 @@
                   "children": [
                     {
                       "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/regions/georgia-region-gudauri.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
+                    {
+                      "type": "element",
                       "tag": "div",
                       "attributes": {},
                       "children": [
@@ -20260,6 +20711,17 @@
                     "class": "country-sight-card"
                   },
                   "children": [
+                    {
+                      "type": "element",
+                      "tag": "img",
+                      "attributes": {
+                        "src": "../../assets/images/countries/georgia/sights/georgia-sight-old-tbilisi.webp",
+                        "alt": "",
+                        "loading": "lazy",
+                        "decoding": "async"
+                      },
+                      "children": []
+                    },
                     {
                       "type": "element",
                       "tag": "div",
@@ -20813,7 +21275,7 @@
           "type": "element",
           "tag": "section",
           "attributes": {
-            "class": "country-section country-sights",
+            "class": "country-section country-sights country-landmarks",
             "data-country-decor-section": ""
           },
           "children": [
@@ -21595,7 +22057,7 @@
               "children": [
                 {
                   "type": "text",
-                  "value": "Поиск тура"
+                  "value": "Подобрать Тур"
                 }
               ]
             }

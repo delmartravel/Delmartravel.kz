@@ -4,8 +4,6 @@ import { useEffect, useRef } from "react";
 
 import { TextAnimate } from "@/components/ui/text-animate";
 
-import { Header } from "./header";
-import { WhatsAppIcon } from "./whatsapp-icon";
 
 export function Hero() {
   const heroRef = useRef<HTMLElement>(null);
@@ -43,12 +41,40 @@ export function Hero() {
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let heroVisible = true;
+    let disposed = false;
+    let playPending = false;
+    let recoveryAttempts = 0;
+    let previousTime = video.currentTime;
+    let lastProgress = performance.now();
+    const shouldPlay = () => !document.hidden && heroVisible && !reducedMotion.matches;
     const updatePlayback = () => {
-      if (document.hidden || !heroVisible || reducedMotion.matches) {
+      if (!shouldPlay()) {
         video.pause();
+        lastProgress = performance.now();
         return;
       }
-      void video.play().catch(() => undefined);
+      if (playPending || !video.paused) return;
+      // Set the property as well as the attribute before requesting autoplay.
+      video.muted = true;
+      playPending = true;
+      void video.play().catch(() => {
+        // A later canplay, user gesture or watchdog tick will retry playback.
+      }).finally(() => {
+        if (!disposed) playPending = false;
+      });
+    };
+    const recover = () => {
+      if (!shouldPlay() || recoveryAttempts >= 2) return;
+      recoveryAttempts += 1;
+      lastProgress = performance.now();
+      playPending = false;
+      if (video.error || recoveryAttempts === 2) video.src = "/assets/videos/hero.mp4";
+      video.load();
+      updatePlayback();
+    };
+    const onPageShow = () => {
+      lastProgress = performance.now();
+      updatePlayback();
     };
     const observer = new IntersectionObserver(([entry]) => {
       heroVisible = entry.isIntersecting;
@@ -56,11 +82,38 @@ export function Hero() {
     }, { rootMargin: "80px 0px", threshold: 0.01 });
 
     observer.observe(hero);
+    video.addEventListener("canplay", updatePlayback);
+    video.addEventListener("error", recover);
+    window.addEventListener("pageshow", onPageShow);
+    window.addEventListener("online", recover);
+    document.addEventListener("pointerdown", updatePlayback, { passive: true });
+    document.addEventListener("keydown", updatePlayback);
     document.addEventListener("visibilitychange", updatePlayback);
     reducedMotion.addEventListener("change", updatePlayback);
+    const watchdog = window.setInterval(() => {
+      if (!shouldPlay()) {
+        lastProgress = performance.now();
+        return;
+      }
+      if (video.currentTime !== previousTime) {
+        previousTime = video.currentTime;
+        lastProgress = performance.now();
+      } else if (performance.now() - lastProgress > 10_000) {
+        recover();
+      }
+      updatePlayback();
+    }, 2_000);
     updatePlayback();
     return () => {
+      disposed = true;
+      window.clearInterval(watchdog);
       observer.disconnect();
+      video.removeEventListener("canplay", updatePlayback);
+      video.removeEventListener("error", recover);
+      window.removeEventListener("pageshow", onPageShow);
+      window.removeEventListener("online", recover);
+      document.removeEventListener("pointerdown", updatePlayback);
+      document.removeEventListener("keydown", updatePlayback);
       document.removeEventListener("visibilitychange", updatePlayback);
       reducedMotion.removeEventListener("change", updatePlayback);
     };
@@ -68,11 +121,11 @@ export function Hero() {
 
   return (
     <section className="hero home-hero" ref={heroRef}>
-      <video ref={videoRef} className="hero-video" autoPlay muted loop playsInline preload="auto" disablePictureInPicture aria-hidden="true">
+      <video ref={videoRef} className="hero-video" autoPlay muted loop playsInline preload="auto" poster="/assets/images/countries/maldives/why/maldives-why-island-resort.webp" disablePictureInPicture aria-hidden="true">
         <source src="/assets/videos/hero.webm" type="video/webm" />
         <source src="/assets/videos/hero.mp4" type="video/mp4" />
       </video>
-      <Header variant="home" />
+      <div className="home-header-space" aria-hidden="true" />
       <div className="home-hero__main">
         <div className="hero-content">
           <p className="eyebrow">Индивидуальный подбор путешествий</p>
@@ -83,16 +136,13 @@ export function Hero() {
           </h1>
           <p className="hero-text">Подберём отдых под ваш стиль жизни: от премиальных курортов и вилл до семейных путешествий и индивидуальных маршрутов.</p>
           <div className="hero-actions">
-            <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="button button-outline"><WhatsAppIcon /><span>Получить подборку</span><i aria-hidden="true">↗</i></a>
+            <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="button button-outline">
+              <span className="text-sm tracking-wide uppercase dark:font-light">Получить подборку</span>
+            </a>
           </div>
         </div>
       </div>
       <div className="home-hero__footer">
-        <div className="hero-stats liquid-glass">
-          <div><strong>30+</strong><p>стран для отдыха</p></div>
-          <div><strong>15+</strong><p>лет опыта</p></div>
-          <div><strong>10000+</strong><p>организованных поездок</p></div>
-        </div>
         <a className="home-hero__continue" href="#formats"><span>Направления</span><i aria-hidden="true">↓</i></a>
       </div>
     </section>

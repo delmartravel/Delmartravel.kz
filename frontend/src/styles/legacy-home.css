@@ -26,7 +26,7 @@
   --text: #061220;
   --muted: rgba(6, 18, 32, .62);
   --serif: var(--font-playfair), "Playfair Display", serif;
-  --sans: var(--font-inter), "Inter", Arial, sans-serif;
+  --sans: var(--serif);
   --page-x: clamp(20px, 4vw, 64px);
   --section-y: clamp(64px, 8vh, 110px);
 }
@@ -2674,7 +2674,7 @@ h1 {
 /* FINAL FONT SYSTEM — STABLE RUSSIAN LAYOUT */
 :root {
   --serif: var(--font-playfair), "Playfair Display", Georgia, serif;
-  --sans: var(--font-inter), "Inter", Arial, sans-serif;
+  --sans: var(--serif);
 }
 
 body {

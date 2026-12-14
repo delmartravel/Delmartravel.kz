@@ -4,3 +4,4 @@ export type {
   AnimationContext,
   ScrollAnimationAdapter,
 } from "./contracts";
+export { SlidingPanel } from "./sliding-panel";

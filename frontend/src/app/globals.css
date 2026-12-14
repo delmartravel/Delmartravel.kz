@@ -203,7 +203,6 @@ html:not(.dark) .reviews-section {
   border-color: rgba(255, 255, 255, .12) !important;
 }
 
-.dark .directions-scene__heading h2,
 .dark .directions-stack__identity strong {
   color: #f4f7f6 !important;
 }

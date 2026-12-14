@@ -356,7 +356,26 @@
   }
 
   .country-page-body .country-hero-layout {
-    margin-bottom: 88px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 72px;
+  }
+
+  .country-page-body .country-hero-layout > .country-hero {
+    grid-area: 1 / 1 / 2 / -1;
+    width: 100%;
+    min-width: 0;
+    min-height: clamp(380px, 85vw, 500px);
+  }
+
+  .country-page-body .country-hero-layout > .country-hero-nav__link--prev {
+    grid-area: 2 / 1;
+    justify-self: start;
+  }
+
+  .country-page-body .country-hero-layout > .country-hero-nav__link--next {
+    grid-area: 2 / 2;
+    justify-self: end;
   }
 
   .country-page-body .country-hero {
@@ -383,6 +402,7 @@
   }
 
   .country-page-body .country-hero-nav__link {
+    max-width: 100%;
     height: 44px;
     box-shadow: 0 8px 22px rgba(7, 20, 29, .08);
   }
@@ -434,5 +454,61 @@
   .country-page-body .country-sight-card,
   .country-page-body .country-sight-card img {
     transition: none;
+  }
+}
+
+.country-page-body .country-landmarks .country-sight-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+}
+
+.country-page-body .country-landmarks .country-sight-card {
+  position: relative;
+  min-height: clamp(360px, 31vw, 480px);
+  justify-content: flex-end;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.country-page-body .country-landmarks .country-sight-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.country-page-body .country-landmarks .country-sight-card > div {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 100px clamp(20px, 2.2vw, 34px) clamp(22px, 2vw, 32px);
+  background: linear-gradient(transparent 24px, rgb(3 15 26 / 48%) 100px, rgb(3 15 26 / 73%));
+  text-shadow: 0 1px 3px rgb(0 0 0 / 65%);
+}
+
+.country-page-body .country-landmarks .country-sight-card :is(h3, p, .country-sight-card__title, .country-card-icon) {
+  color: #fff !important;
+  background: none !important;
+  opacity: 1;
+}
+
+.country-page-body .country-landmarks .country-sight-card h3 {
+  font-size: clamp(24px, 2.1vw, 32px);
+  text-wrap: balance;
+}
+
+.country-page-body .country-landmarks .country-sight-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .country-page-body .country-landmarks .country-sight-grid {
+    grid-template-columns: 1fr;
   }
 }

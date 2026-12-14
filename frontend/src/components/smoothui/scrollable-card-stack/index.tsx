@@ -5,7 +5,7 @@
 import { cn } from "@/lib/utils";
 import { ShinyButton } from "@/components/ui/shiny-button";
 import { TextAnimate } from "@/components/ui/text-animate";
-import { ArrowLeft, ArrowRight, MoveUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { useCallback, useRef, useState } from "react";
 
@@ -14,6 +14,8 @@ const SCALE_FACTOR = 0.08;
 const MIN_SCALE = 0.08;
 const MAX_SCALE = 2;
 const CARD_PADDING = 100;
+const FRAME_OFFSET = -30;
+const FRAMES_VISIBLE_LENGTH = 3;
 
 export interface CardItem {
   href: string;
@@ -50,8 +52,6 @@ const ScrollableCardStack: React.FC<ScrollableCardStackProps> = ({
   const totalItems = items.length;
 
   // Constants for visual effects - matching reference code exactly
-  const FRAME_OFFSET = -30;
-  const FRAMES_VISIBLE_LENGTH = 3;
 
   // Clamp function from reference code - memoized to prevent recreation
   const clamp = useCallback(
@@ -283,7 +283,6 @@ const ScrollableCardStack: React.FC<ScrollableCardStackProps> = ({
             </div>
             <ShinyButton className="directions-stack__open" type="button" aria-label={`Перейти к направлению ${items[currentIndex]?.name}`} onClick={() => window.location.assign(items[currentIndex]?.href)}>
               <span>Перейти</span>
-              <MoveUpRight aria-hidden="true" />
             </ShinyButton>
           </div>
         </div>

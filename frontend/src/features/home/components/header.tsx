@@ -4,11 +4,12 @@ import "./header.css";
 
 import Link from "next/link";
 
-import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
-import { navigationCountries } from "../data";
+import { CompanyMenu } from "./company-menu";
+import { DestinationsMenu } from "./destinations-menu";
 import { MobileMenu } from "./mobile-menu";
 import { WhatsAppIcon } from "./whatsapp-icon";
 import { Wordmark } from "./wordmark";
+import { TourSearchNotice } from "./tour-search-notice";
 
 export function Header({ variant = "default" }: { variant?: "default" | "home" }) {
   return (
@@ -18,21 +19,15 @@ export function Header({ variant = "default" }: { variant?: "default" | "home" }
         <div className="logo"><Wordmark /></div>
         <nav className="menu" aria-label="Главная навигация">
           <Link href="/">Главная</Link>
-          <Link href="/#why-us" prefetch={false}>Почему мы</Link>
-          <div className="menu-destinations">
-            <Link href="/#formats" prefetch={false} className="menu-destinations__toggle">Направления</Link>
-            <div className="menu-destinations__list" aria-label="Страны">
-              {navigationCountries.map(([slug, name]) => <Link key={slug} href={`/pages/${slug}/index.html`}>{name}</Link>)}
-            </div>
-          </div>
-          <Link href="/pages/search/index.html">Поиск тура</Link>
-          <Link href="/#contacts" prefetch={false}>Контакты</Link>
+          <DestinationsMenu />
+          <TourSearchNotice />
+          <TourSearchNotice label="Экскурсии" />
+          <CompanyMenu />
         </nav>
         <div className="header-actions">
-          <AnimatedThemeToggler className="delmar-theme-toggle" duration={520} aria-label="Сменить тему" />
-          <div className="lang-switch">
-            <a href="#" className="active">RU</a><a href="#">KZ</a><a href="#">EN</a>
-          </div>
+          <LanguageSwitch />
+
+
           <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="header-button">
             <WhatsAppIcon />WhatsApp
           </a>
@@ -42,3 +37,4 @@ export function Header({ variant = "default" }: { variant?: "default" | "home" }
     </header>
   );
 }
+import { LanguageSwitch } from "@/i18n/language-switch";

@@ -334,7 +334,7 @@ html:not(.dark) .header.delmar-header--surface .lang-switch.lang-switch--ready a
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1180px) {
   .header.delmar-header .header-glass {
     min-height: 58px;
     padding: 0 12px;
@@ -596,3 +596,146 @@ html:not(.dark) .header.delmar-header--surface .lang-switch.lang-switch--ready a
   .home-mobile-menu__overlay,
   .home-mobile-menu__drawer { transition-duration: 1ms; }
 }
+
+.header.delmar-header .company-menu__toggle {
+  min-height: 46px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f6f7f4;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 520;
+  line-height: 1;
+  letter-spacing: -.01em;
+  opacity: .84;
+  cursor: pointer;
+  transition: opacity 180ms ease;
+}
+
+.header.delmar-header .company-menu__toggle:hover,
+.header.delmar-header .company-menu__toggle:focus-visible,
+.header.delmar-header .company-menu.is-open .company-menu__toggle {
+  opacity: 1;
+}
+
+.header.delmar-header .company-menu__toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.header.delmar-header .company-menu .menu-destinations__list {
+  min-width: 180px;
+}
+
+.header.delmar-header .menu > :is(a, button),
+.header.delmar-header .menu > .menu-destinations > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 560;
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: 1;
+}
+
+.header.delmar-header .menu > .menu-destinations {
+  display: flex;
+  align-items: center;
+  align-self: center;
+}
+
+.header.delmar-header :is(.destinations-menu, .company-menu) .menu-destinations__list {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -8px);
+  clip-path: inset(0 0 100% 0 round 12px);
+  transition:
+    opacity 220ms ease,
+    transform 320ms cubic-bezier(.22, 1, .36, 1),
+    clip-path 320ms cubic-bezier(.22, 1, .36, 1),
+    visibility 0s linear 320ms;
+}
+
+.header.delmar-header :is(.destinations-menu, .company-menu).is-open .menu-destinations__list {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+  clip-path: inset(0 0 0 0 round 12px);
+  transition-delay: 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header.delmar-header :is(.destinations-menu, .company-menu) .menu-destinations__list { transition: none; }
+}
+
+
+html:not(.dark) .header.delmar-header--surface .company-menu__toggle {
+  color: rgba(11, 29, 38, .72);
+}
+
+html:not(.dark) .header.delmar-header--surface .company-menu__toggle:hover,
+html:not(.dark) .header.delmar-header--surface .company-menu__toggle:focus-visible {
+  color: #075e55;
+}
+
+@media (max-width: 1180px) {
+  .home-mobile-menu__company summary {
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid rgba(6, 18, 32, .1);
+    color: inherit;
+    font-size: clamp(22px, 6.5vw, 28px);
+    font-weight: 480;
+    letter-spacing: -.035em;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .home-mobile-menu__company summary::-webkit-details-marker { display: none; }
+
+  .home-mobile-menu__company summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    margin-right: 5px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+  }
+
+  .home-mobile-menu__company[open] summary::after { transform: rotate(225deg); }
+  .home-mobile-menu__company-links { padding: 8px 0 8px 18px; }
+
+  .home-mobile-menu__nav .home-mobile-menu__company-links a {
+    min-height: 46px;
+    font-size: 18px;
+    letter-spacing: -.01em;
+  }
+
+  .home-mobile-menu__company summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  .dark .home-mobile-menu__company summary { border-color: rgba(255, 255, 255, .1); }
+}
+/* Keep language controls hidden until translations are available. */
+.header.delmar-header .lang-switch,
+.home-mobile-menu .home-mobile-menu__languages {
+  display: none !important;
+}
+.delmar-header--surface {
+  --sans: var(--font-inter), "Inter", Arial, sans-serif;
+  font-family: var(--sans);
+}
+

@@ -1,0 +1,492 @@
+/* The saved dark preference now selects the user's warm grey palette. */
+.dark body,
+.dark .country-page-body,
+.dark .search-page-body,
+.dark .legacy-home .travel-moods,
+.dark .legacy-home .why-us,
+.dark .legacy-home .why-us.why-story,
+.dark .legacy-home .process-section,
+.dark .legacy-home .reviews-section {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.dark .country-page-body {
+  --country-bg: var(--background);
+  --country-surface: var(--card);
+  --country-ink: var(--foreground);
+  --country-muted: var(--muted-foreground);
+  --country-line: var(--border);
+  --country-accent: var(--primary);
+  --country-photo-frame: var(--card);
+  --country-photo-border: var(--border);
+}
+
+.dark .search-page-body {
+  --search-bg: var(--background);
+  --search-shell: var(--secondary);
+  --search-panel: var(--card);
+  --search-ink: var(--foreground);
+  --search-muted: var(--muted-foreground);
+  --search-line: var(--border);
+  --search-line-strong: var(--input);
+  --search-brand: var(--primary);
+  --search-brand-dark: var(--primary);
+  --search-gold: #8c693f;
+  --search-skeleton: var(--muted);
+  --search-hero: var(--secondary);
+  --search-hero-deep: var(--secondary);
+  --search-focus: rgb(10 55 51 / 18%);
+}
+
+.dark .legacy-home .directions-hotels h2,
+.dark .legacy-home .directions-stack__identity strong,
+.dark .legacy-home .featured-banners h1,
+.dark .company-page :is(h1, h2, h3, h4),
+.dark .legacy-home .why-story__copy h2,
+.dark .legacy-home .why-left h2,
+.dark .legacy-home .section-head h2,
+.dark .legacy-home .why-card h3,
+.dark .country-page h1,
+.dark .country-page h2,
+.dark .country-page h3,
+.dark .search-page h1,
+.dark .search-page h2,
+.dark .search-page h3 {
+  color: #000 !important;
+}
+
+.dark .legacy-home .directions-scene__eyebrow,
+.dark .legacy-home .directions-scene__heading > span,
+.dark .legacy-home .directions-stack__identity span,
+.dark .legacy-home .why-story__narrative p,
+.dark .legacy-home .why-left > p:not(.section-label),
+.dark .legacy-home .section-head > p:not(.section-label),
+.dark .legacy-home .why-card p,
+.dark .country-page p,
+.dark .search-page p {
+  color: var(--muted-foreground) !important;
+}
+
+.dark .legacy-home .directions-scene__heading,
+.dark .legacy-home .directions-stack__arrows {
+  border-color: var(--border) !important;
+}
+
+.dark .legacy-home .directions-stack__arrows { background: var(--directions-button-bg); }
+.dark .legacy-home .why-story__media { background: var(--card); }
+
+body :is(button, [role="button"], .button, .company-about-whatsapp, .company-social-button, .hotel-preview__body a, .hotel-country-label, .directions-hotels__link, .country-hero-nav__link):not(.delmar-header *, .home-mobile-menu *) {
+  text-transform: uppercase;
+}
+
+.dark .country-page .country-hero h1,
+.dark .country-page .country-hero p {
+  color: #fff !important;
+}
+
+.dark .legacy-home .why-card,
+.dark .country-page article,
+.dark .country-page [class*="card"],
+.dark .tour-search-form,
+.dark .tour-search-field,
+.dark .tour-search-panel,
+.dark .tour-search-list,
+.dark .search-results,
+.dark .search-results__toolbar,
+.dark .hotel-result-card {
+  background-color: var(--card) !important;
+  border-color: var(--border) !important;
+  color: var(--foreground);
+}
+
+.dark .country-page-body .country-sight-card { background: var(--card) !important; }
+.dark .country-page-body .country-page .country-card-icon {
+  background: transparent !important;
+}
+.dark .country-page-body .country-travel-notes .country-sight-card__title {
+  width: fit-content;
+  max-width: 100%;
+  background-color: transparent !important;
+  font-family: var(--serif);
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 500;
+}
+
+.dark .country-page-body.country-page-shell .country-hero {
+  box-shadow: 0 16px 38px rgb(6 18 32 / 16%);
+}
+
+.dark .country-page-body.country-page-shell .country-hero::after {
+  background: linear-gradient(to top, rgb(6 18 32 / 92%), rgb(6 18 32 / 68%) 24%, transparent 62%);
+}
+
+.dark .country-page-body.country-page-shell .country-hero-nav__link {
+  background: var(--dark-button-background);
+  color: #fff;
+  box-shadow: none;
+}
+
+.dark .country-page-body.country-page-shell .country-hero-nav__link:hover {
+  background: color-mix(in srgb, var(--dark-button-background) 85%, black);
+}
+
+.dark .country-page-body.country-page-shell .country-hero-nav__arrow {
+  color: #fff;
+  background: rgb(255 255 255 / 8%);
+  border-color: rgb(255 255 255 / 20%);
+}
+.dark .country-page-body .country-resort {
+  --card: color-mix(in srgb, var(--background) 92%, white);
+  --country-surface: var(--card);
+  --country-photo-frame: var(--card);
+}
+.dark .country-page-body .country-hotels-cta {
+  background: var(--secondary);
+  border-radius: 14px;
+}
+
+.dark .country-page-body .country-page .country-hotels-cta h2 {
+  color: #fff !important;
+}
+
+.dark .country-page-body .country-hero__content .button,
+.dark .country-page-body .country-hotels-cta .button.button-light {
+  background: var(--dark-button-background);
+  color: #fff;
+  border-color: transparent;
+}
+
+.dark .country-page-body .country-hero__content .button:is(:hover, :focus-visible),
+.dark .country-page-body .country-hotels-cta .button.button-light:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--dark-button-background) 85%, black);
+}
+
+.dark .country-side-nav,
+.dark .country-hero-nav__link,
+.dark .country-page-body .country-hero-nav__link {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--foreground);
+}
+
+.dark .country-side-nav span,
+.dark .country-side-nav strong { color: var(--foreground); }
+.dark .country-hero-nav__link:hover { background: var(--popover); color: var(--primary); }
+.dark .country-hero-nav__arrow { background: var(--secondary); border-color: var(--border); }
+
+/* The photo hero keeps its white controls; internal headers use dark ink. */
+.dark .header.delmar-header--surface .wordmark,
+.dark .header.delmar-header--surface .menu a,
+.dark .header.delmar-header--surface .company-menu__toggle,
+.dark .header.delmar-header--surface .delmar-theme-toggle,
+.dark .header.delmar-header--surface .header-button,
+.dark .header.delmar-header--surface .home-mobile-menu-trigger {
+  color: var(--foreground);
+}
+
+.dark .header.delmar-header--surface .menu,
+.dark .header.delmar-header--surface .lang-switch,
+.dark .header.delmar-header--surface .delmar-theme-toggle,
+.dark .header.delmar-header--surface .header-button,
+.dark .header.delmar-header--surface .home-mobile-menu-trigger {
+  background: rgb(255 255 255 / 10%);
+  border-color: var(--border);
+}
+
+.dark .header.delmar-header .menu-destinations__list {
+  background: color-mix(in srgb, var(--popover) 64%, transparent);
+  border-color: var(--border);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 18px 46px rgb(6 18 32 / 16%), inset 0 1px 0 rgb(255 255 255 / 12%);
+}
+
+.dark .header.delmar-header .menu-destinations__list a { color: var(--foreground); }
+.dark .header.delmar-header .menu-destinations__list a:hover { background: rgb(23 35 32 / 7%); color: var(--primary); }
+.dark .header.delmar-header--home .menu-destinations__list {
+  background: rgb(5 17 28 / 48%);
+  border-color: rgb(246 247 244 / 20%);
+}
+.dark .header.delmar-header--home .menu-destinations__list a {
+  color: #f6f7f4;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+}
+.dark .header.delmar-header--home .menu-destinations__list a:hover,
+.dark .header.delmar-header--home .menu-destinations__list a:focus-visible {
+  background: rgb(246 247 244 / 10%);
+  color: #fff;
+}
+.dark .header.delmar-header--surface .menu a:hover,
+.dark .header.delmar-header--surface .menu a:focus-visible,
+.dark .header.delmar-header--surface .header-button:hover,
+.dark .header.delmar-header--surface .header-button:focus-visible {
+  color: var(--primary);
+}
+.dark .header.delmar-header--surface .lang-switch a { color: var(--muted-foreground); }
+.dark .header.delmar-header--surface .lang-switch a.active { background: var(--primary); color: #fff; }
+
+.dark .home-mobile-menu .home-mobile-menu__drawer { background: var(--background); color: var(--foreground); border-color: var(--border); }
+.dark .home-mobile-menu .home-mobile-menu__nav a { color: var(--foreground); border-color: var(--border); }
+.dark .home-mobile-menu .home-mobile-menu__top,
+.dark .home-mobile-menu .home-mobile-menu__company summary { border-color: var(--border); }
+.dark .home-mobile-menu .home-mobile-menu__top > span,
+.dark .home-mobile-menu .home-mobile-menu__languages button { color: var(--muted-foreground); }
+.dark .home-mobile-menu .home-mobile-menu__close,
+.dark .home-mobile-menu .home-mobile-menu__languages,
+.dark .home-mobile-menu .home-mobile-menu__theme-row { background: var(--secondary); border-color: var(--border); color: var(--foreground); }
+.dark .home-mobile-menu .home-mobile-menu__languages button.active { background: var(--primary); color: #fff; }
+.dark .home-mobile-menu .home-mobile-menu__theme-toggle { background: var(--primary); color: #fff; }
+
+/* Form controls and their native menus need the same readable palette. */
+.dark .tour-search-form input,
+.dark .tour-search-form select,
+.dark .tour-search-form button:not(.tour-search-submit),
+.dark .tour-search-form [role="button"],
+.dark .tour-search-check { color: var(--foreground); border-color: var(--border); }
+.dark .tour-search-form input::placeholder { color: var(--muted-foreground); }
+.dark .search-page-body .tour-search-primary .tour-search-field { background: var(--card) !important; border-color: var(--border) !important; }
+.dark .search-page-body .tour-search-mode__option { color: var(--muted-foreground); border-color: var(--border) !important; background: var(--card) !important; }
+.dark .search-page-body .tour-search-mode__option:has(input:checked) { color: #fff; background: var(--primary) !important; border-color: var(--primary) !important; }
+.dark .search-page-body .tour-search-age-btn.is-selected,
+.dark .search-page-body .tour-search-age-btn:hover,
+.dark .search-page-body .tour-search-stepper:not(:disabled):hover { color: #fff; background: var(--primary); }
+.dark .search-page-body .tour-search-date-btn.is-in-range { color: var(--foreground); background: var(--secondary); }
+.dark .search-page-body .tour-search-date-btn:disabled { color: rgb(23 35 32 / 38%); }
+.dark .search-page-body .tour-search-trigger {
+  background-image: linear-gradient(45deg, transparent 50%, var(--foreground) 50%), linear-gradient(135deg, var(--foreground) 50%, transparent 50%) !important;
+}
+.dark .search-page-body .tour-search-icon-btn::before,
+.dark .search-page-body .tour-search-child-age-trigger::after { border-color: var(--foreground); }
+.dark .search-page-body .search-result-card__actions button,
+.dark .search-page-body .search-result-card__details-actions button { color: var(--primary); }
+.dark .search-page-body .search-result-card__actions button:disabled,
+.dark .search-page-body .search-result-card__details-actions button:disabled { color: var(--muted-foreground); }
+
+/* Reviews and photographic hero content retain their deliberate white text. */
+.dark .legacy-home .final-cta { background: var(--primary) !important; border-color: var(--border); }
+.dark .legacy-home .final-cta h2,
+.dark .legacy-home .final-cta p { color: #fff; }
+
+.dark .site-footer,
+.dark .legacy-home .site-footer,
+.dark .country-page-body .site-footer,
+.dark .search-page-body .site-footer {
+  background: var(--background);
+  border-color: var(--border);
+  color: var(--foreground);
+}
+.dark .site-footer h3,
+.dark .site-footer .footer-col a,
+.dark .site-footer .footer-brand p,
+.dark .site-footer .footer-col p,
+.dark .site-footer .footer-bottom p { color: var(--foreground); }
+.dark .site-footer .footer-col h4 { color: var(--primary); }
+.dark .site-footer .footer-bottom { border-color: var(--border); }
+.dark .site-footer .footer-socials a { color: var(--foreground); border-color: var(--border); background: transparent; }
+.dark .site-footer .footer-socials a:hover { color: var(--primary); background: var(--card); border-color: var(--primary); }
+.dark .site-footer .footer-socials a[href*="instagram.com"],
+.dark .company-social-button--instagram { background: var(--social-instagram); }
+.dark .site-footer .footer-socials a[href*="tiktok.com"],
+.dark .company-social-button--tiktok {
+  background: var(--social-tiktok);
+  box-shadow: inset 1px 0 #25f4ee, inset -1px 0 #fe2c55;
+}
+.dark .site-footer .footer-socials a[href*="t.me/"],
+.dark .company-social-button--telegram { background: var(--social-telegram); }
+.dark .site-footer .footer-socials a:is([href*="instagram.com"], [href*="tiktok.com"], [href*="t.me/"]):hover { filter: brightness(1.09); }
+
+/* Dark green reviews and a deeper footer. */
+.dark .legacy-home .travel-review-card,
+.dark .legacy-home .reviews-marquee > div .travel-review-card:nth-child(even) {
+  --review-background: var(--brand-green);
+  background: var(--review-background);
+  color: #f1e7d7;
+  border-color: rgba(241,231,215,.16);
+}
+.dark .legacy-home .travel-review-card p,
+.dark .legacy-home .travel-review-card__head strong,
+.dark .legacy-home .travel-review-card__head span,
+.dark .legacy-home .travel-review-card__source,
+.dark .legacy-home .travel-review-card__source:hover { color: #f1e7d7; }
+.dark .site-footer,
+.dark .legacy-home .site-footer,
+.dark .country-page-body .site-footer,
+.dark .search-page-body .site-footer {
+  --foreground: #fff;
+  --primary: #fff;
+  --border: rgb(255 255 255 / 28%);
+  background: var(--footer-surface) !important;
+  color: var(--foreground);
+}
+.dark .legacy-home .site-footer .footer-brand h3 { color: var(--foreground); }
+.dark .legacy-home .featured-offer { background: #0d2924; border: 1px solid rgba(238,232,220,.16); }
+.dark .legacy-home .featured-offer::after { background: linear-gradient(180deg, transparent, rgba(3,22,16,.35)); }
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .menu-destinations__list a { color: var(--foreground); }
+.dark .header.delmar-header--surface .lang-switch a.active,
+.dark .home-mobile-menu .home-mobile-menu__languages button.active,
+.dark .home-mobile-menu .home-mobile-menu__theme-toggle,
+.dark .search-page-body .tour-search-mode__option:has(input:checked) { color: var(--primary-foreground); }
+
+/* Beige page backgrounds; the footer retains its dark palette. */
+.dark .legacy-home .home-header-float[data-surface="dark"] .home-header .menu,
+.dark .legacy-home .home-header-float[data-surface="dark"] .home-header .lang-switch,
+.dark .legacy-home .home-header-float[data-surface="dark"] .home-header .home-mobile-menu-trigger {
+  background: rgba(4, 24, 37, .12);
+  border-color: rgba(246, 247, 244, .28);
+}
+.dark .legacy-home .travel-moods,
+.dark .legacy-home .directions-scene,
+.dark .legacy-home .reviews-section,
+.dark .company-page-shell,
+.dark .search-page-body,
+.dark .country-page-body { background: var(--background); }
+.dark .legacy-home .home-header-float[data-surface="light"] { --home-paper: #111; --home-line: rgb(17 17 17 / 18%); }
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .header-glass {
+  background: var(--background);
+  border-color: rgb(17 17 17 / 18%);
+  box-shadow: 0 6px 18px rgb(6 18 32 / 12%);
+  transition: none;
+}
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .wordmark,
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .menu > :is(a, button),
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .lang-switch a:not(.active),
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .company-menu__toggle,
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .home-mobile-menu-trigger {
+  color: var(--home-paper);
+  text-shadow: none;
+}
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .menu {
+  border-color: var(--home-line);
+}
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .lang-switch::before { background: var(--brand-green); }
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .lang-switch:not(.lang-switch--ready) a.active { background: var(--brand-green); }
+.dark .legacy-home .home-header-float[data-surface="light"] .home-header .lang-switch a.active { color: #f5efe4; }
+
+.dark .company-social-button i { background: rgba(23,55,47,.06); border-color: var(--border); }
+.dark .company-social-button:hover { color: var(--brand-green); }
+.dark .company-social-button:is(.company-social-button--instagram, .company-social-button--tiktok, .company-social-button--telegram) {
+  color: #fff;
+  padding-inline-start: 8px;
+}
+.dark .company-social-button:is(.company-social-button--instagram, .company-social-button--tiktok, .company-social-button--telegram) i {
+  color: #fff;
+  background: rgb(255 255 255 / 12%);
+  border-color: rgb(255 255 255 / 28%);
+}
+.dark .company-social-button--instagram i::before { background: none; color: #fff; }
+.dark .company-social-button--tiktok i::before { color: #fff; }
+.whatsapp-name,
+.company-social-button span,
+.header-button[href*="wa.me"],
+.home-mobile-menu a[href*="wa.me"] span,
+.floating-messenger a,
+.floating-messenger a span {
+  text-transform: none;
+}
+
+.company-contact-socials .company-social-button--whatsapp,
+.dark .company-contact-socials .company-social-button--whatsapp:hover {
+  background: var(--brand-green, #07594f);
+  color: #fff;
+  padding-inline-start: 8px;
+}
+
+.company-contact-socials .company-social-button--whatsapp i {
+  color: #fff;
+  background: rgb(255 255 255 / 12%);
+  border-color: rgb(255 255 255 / 28%);
+}
+
+/* Shared background for the home page and hotel selection. */
+.dark .legacy-home,
+.dark .hotels-page-shell {
+  background: var(--background);
+}
+.dark .company-page-header { background: var(--background); }
+.dark body .header.delmar-header.delmar-header--surface .header-glass {
+  background: var(--background);
+  --sans: var(--serif);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-color: rgb(17 17 17 / 18%);
+  box-shadow: 0 6px 18px rgb(6 18 32 / 12%);
+}
+
+.dark .legacy-home .home-header-float[data-surface="dark"] .header.delmar-header.home-header .header-glass {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.dark .header.delmar-header .header-glass :is(.wordmark, .menu > a, .company-menu__toggle, .lang-switch a, .header-button, .home-mobile-menu-trigger) {
+  color: #fff;
+  opacity: 1;
+  text-shadow: 0 1px 3px rgb(6 18 32 / 55%);
+}
+
+.dark .header.delmar-header--surface .header-glass .menu {
+  border-color: rgb(17 17 17 / 18%);
+  background: rgb(255 255 255 / 10%);
+}
+
+.dark .header.delmar-header.delmar-header--surface .header-glass :is(.wordmark, .menu > a, .menu > button, .company-menu__toggle, .menu-destinations__toggle, .home-mobile-menu-trigger) {
+  color: #111;
+  font-family: var(--serif);
+  text-shadow: none;
+}
+
+.dark .header.delmar-header .header-glass .header-actions .header-button {
+  background: var(--brand-green);
+  color: #fff;
+  text-shadow: none;
+}
+
+
+.home-mobile-menu .home-mobile-menu__drawer {
+  background: var(--background);
+  color: #111;
+}
+
+.home-mobile-menu .home-mobile-menu__top > span {
+  color: #111;
+}
+
+#home-mobile-drawer .home-mobile-menu__close {
+  background: transparent;
+  color: #111;
+  border-color: rgb(17 17 17 / 18%);
+}
+
+.home-mobile-menu .home-mobile-menu__nav > :is(a, button),
+.home-mobile-menu .home-mobile-menu__company > summary {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 10px 0;
+  color: #111;
+  border-bottom: 1px solid rgb(17 17 17 / 18%);
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.home-mobile-menu .home-mobile-menu__nav > a[href*="wa.me"] {
+  width: fit-content;
+  margin-top: 16px;
+  padding-inline: 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--brand-green, #07594f);
+  color: #fff;
+  font-size: 18px;
+}
+
+.legacy-home :is(#featured-offers-title, #company-partners-title),
+.company-page :is(#company-story-title, #company-trust-title, #company-partners-title, #company-services-title, #company-approach-title),
+.legacy-home #reviews > .reviews-marquee-section__head > h2,
+.country-page > .country-section > .country-section__head > h2,
+.country-page .country-resort-list > .country-resort > div > h3 {
+  color: #cbbda3 !important;
+}

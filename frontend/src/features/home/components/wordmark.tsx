@@ -16,7 +16,7 @@ const wordmarkFonts = [
   { family: "'Libre Baskerville', serif", size: "23px", weight: 400, spacing: "-.035em" },
   { family: "'Lora', serif", size: "26px", weight: 500, spacing: "-.045em" },
   { family: "'Italiana', serif", size: "28px", weight: 400, spacing: "-.02em" },
-  { family: "'Forum', serif", size: "30px", weight: 400, spacing: "-.025em" },
+  { family: "'Forum', serif", size: "30px", weight: 400, spacing: "-.045em" },
   { family: "'Manrope', sans-serif", size: "24px", weight: 500, spacing: "-.055em" },
   { family: "'Plus Jakarta Sans', sans-serif", size: "23px", weight: 500, spacing: "-.055em" },
   { family: "'Outfit', sans-serif", size: "26px", weight: 500, spacing: "-.045em" },
@@ -50,14 +50,15 @@ export function Wordmark() {
     };
   }, []);
 
-  const font = wordmarkFonts[fontIndex];
 
+  const font = wordmarkFonts[fontIndex];
+  const wordmarkStyle = { fontFamily: font.family, fontSize: font.size, fontWeight: font.weight, letterSpacing: font.spacing };
   if (ready && !motionAllowed) {
     return (
-      <span className="wordmark" aria-label="Del Mar Travel" data-font-index={fontIndex} data-ready="true">
+      <span className="wordmark" aria-label="Del Mar Travel" data-ready="true">
         <span
           className="wordmark__text wordmark__text--static"
-          style={{ fontFamily: font.family, fontSize: font.size, fontWeight: font.weight, letterSpacing: font.spacing }}
+          style={wordmarkStyle}
         >
           Del Mar Travel
         </span>
@@ -66,7 +67,7 @@ export function Wordmark() {
   }
 
   return (
-    <span className="wordmark" aria-label="Del Mar Travel" data-font-index={fontIndex} data-ready={ready}>
+    <span className="wordmark" aria-label="Del Mar Travel" data-ready={ready}>
       <HyperText
         key={fontIndex}
         as="span"
@@ -75,7 +76,7 @@ export function Wordmark() {
         startOnView={false}
         characterSet={characters}
         className="wordmark__text"
-        style={{ fontFamily: font.family, fontSize: font.size, fontWeight: font.weight, letterSpacing: font.spacing }}
+        style={wordmarkStyle}
         aria-hidden="true"
       >
         Del Mar Travel

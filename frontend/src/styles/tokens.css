@@ -1,4 +1,11 @@
 :root {
+  --footer-surface: linear-gradient(115deg, #555658, #5d5d5f 38%, #4d4d4f 82%);
+  --social-instagram: linear-gradient(115deg, #a84612, #ac205e 48%, #6740a2);
+  --social-tiktok: #111116;
+  --social-telegram: #176f9b;
+  --brand-green: #1f543e;
+  --dark-button-background: var(--brand-green);
+  --dark-button-foreground: #ffbb6b;
   color-scheme: light;
 
   --brand-ink: #061220;
@@ -42,23 +49,23 @@
 }
 
 .dark {
-  color-scheme: dark;
-  --background: #061220;
-  --foreground: #f8fbfa;
-  --card: #0c1b29;
-  --card-foreground: #f8fbfa;
-  --popover: #0c1b29;
-  --popover-foreground: #f8fbfa;
-  --primary: #6fc3b6;
-  --primary-foreground: #061f1b;
-  --secondary: #132a2b;
-  --secondary-foreground: #edf8f5;
-  --muted: #122431;
-  --muted-foreground: #a8b8b5;
-  --accent: #493d25;
-  --accent-foreground: #fff7e6;
-  --destructive: #ff8a80;
-  --border: rgb(255 255 255 / 12%);
-  --input: rgb(255 255 255 / 16%);
-  --ring: #6fc3b6;
+  color-scheme: light;
+  --background: #e8f3fe;
+  --foreground: #17372f;
+  --card: #e3d7c4;
+  --card-foreground: #17372f;
+  --popover: #eee3d1;
+  --popover-foreground: #17372f;
+  --primary: var(--brand-green);
+  --primary-foreground: #f5efe4;
+  --secondary: #d0c0a7;
+  --secondary-foreground: #17372f;
+  --muted: #cdbca1;
+  --muted-foreground: #4d5b4f;
+  --accent: #bca37d;
+  --accent-foreground: #17372f;
+  --destructive: #a32f24;
+  --border: rgb(23 55 47 / 20%);
+  --input: rgb(23 55 47 / 30%);
+  --ring: var(--brand-green);
 }
