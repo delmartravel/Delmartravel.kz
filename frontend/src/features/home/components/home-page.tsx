@@ -6,7 +6,7 @@ import { FloatingHomeHeader } from "./floating-home-header";
 import { Hero } from "./hero";
 import { Reviews } from "./reviews-section";
 import { FeaturedBanners } from "./featured-banners";
-import { Destinations } from "./sections";
+import { Destinations, TravelApproach } from "./sections";
 
 export function HomePage() {
   return (
@@ -15,6 +15,7 @@ export function HomePage() {
       <Hero />
       <Destinations />
       <FeaturedBanners />
+      <TravelApproach />
       <Reviews />
       <div className="home-partners">
         <CompanyPartners headingLevel="h2" />

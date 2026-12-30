@@ -488,5 +488,84 @@ body :is(button, [role="button"], .button, .company-about-whatsapp, .company-soc
 .legacy-home #reviews > .reviews-marquee-section__head > h2,
 .country-page > .country-section > .country-section__head > h2,
 .country-page .country-resort-list > .country-resort > div > h3 {
-  color: #cbbda3 !important;
+  color: #c5965e !important;
+}
+
+.legacy-home #company-partners-title,
+.legacy-home #featured-offers-title,
+.legacy-home #travel-approach-title,
+.legacy-home #reviews > .reviews-marquee-section__head > h2,
+.legacy-home #formats .directions-scene__heading > h2,
+.company-page :is(#company-story-title, #company-trust-title, #company-partners-title) {
+  color: #c5965e !important;
+}
+
+/* Primary actions for tour selection and contact. */
+body :is(
+  .legacy-home .final-cta__action,
+  .country-page-body .country-hero__content .button,
+  .search-page-body .tour-search-submit,
+  .search-page-body .tour-search-apply-btn,
+  .search-page-body .search-result-card__offer-button
+) {
+  --action-background: #c5965e;
+  background: var(--action-background) !important;
+  color: #fff !important;
+}
+
+body :is(
+  .legacy-home .final-cta__action,
+  .country-page-body .country-hero__content .button,
+  .search-page-body .tour-search-submit,
+  .search-page-body .tour-search-apply-btn,
+  .search-page-body .search-result-card__offer-button
+):is(:hover, :focus-visible) {
+  --action-background: color-mix(in srgb, #c5965e 85%, black);
+}
+
+body .legacy-home .home-hero .hero-actions .button {
+  background: #c5965e !important;
+  color: #fff !important;
+}
+
+body .legacy-home .home-hero .hero-actions .button:is(:hover, :focus-visible) {
+  filter: brightness(.9);
+}
+
+body .country-page-body .country-hotels-cta .button.button-light {
+  background: var(--brand-green, #07594f) !important;
+  color: #fff !important;
+}
+
+body .country-page-body .country-hotels-cta .button.button-light:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, #07594f 85%, black) !important;
+}
+
+body .company-about-whatsapp {
+  background: var(--brand-green, #07594f) !important;
+  color: #fff !important;
+}
+
+body .company-about-whatsapp:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, #07594f 85%, black) !important;
+}
+
+body .header.delmar-header .header-glass .header-actions .header-button {
+  background: var(--brand-green, #07594f);
+  color: #fff;
+}
+
+body .header.delmar-header .header-glass .header-actions .header-button:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, #07594f 85%, black);
+  color: #fff;
+}
+
+/* Use lining figures so numerals share the same baseline and height. */
+body, body * {
+  font-variant-numeric: lining-nums !important;
+}
+
+body .search-hotel-room__price b,
+body .search-hotel-gallery__counter {
+  font-variant-numeric: lining-nums tabular-nums !important;
 }

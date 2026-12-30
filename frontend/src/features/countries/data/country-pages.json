@@ -483,7 +483,7 @@
                       "tag": "img",
                       "attributes": {
                         "src": "../../assets/images/countries/turkey/regions/turkey-region-belek.webp",
-                        "alt": "Территория премиального курорта Rixos Premium Belek",
+                        "alt": "Песчаное побережье и курорты Белека с высоты",
                         "loading": "lazy",
                         "decoding": "async"
                       },
@@ -697,7 +697,7 @@
                       "tag": "img",
                       "attributes": {
                         "src": "../../assets/images/countries/turkey/regions/turkey-region-kemer.webp",
-                        "alt": "Вид сверху на отель, бассейны и пляж Amara Club Marine Nature в Кемере",
+                        "alt": "Море и лесистое побережье Кемера с высоты",
                         "loading": "lazy",
                         "decoding": "async"
                       },
@@ -804,7 +804,7 @@
                       "tag": "img",
                       "attributes": {
                         "src": "../../assets/images/countries/turkey/regions/turkey-region-side.webp",
-                        "alt": "Бассейн премиального курорта Paloma Oceana в Сиде",
+                        "alt": "Храм Аполлона в Сиде на закате",
                         "loading": "lazy",
                         "decoding": "async"
                       },
@@ -911,7 +911,7 @@
                       "tag": "img",
                       "attributes": {
                         "src": "../../assets/images/countries/turkey/regions/turkey-region-alanya.webp",
-                        "alt": "Территория пятизвёздочного Long Beach Resort в Аланье",
+                        "alt": "Пляж Клеопатры и побережье Аланьи с высоты",
                         "loading": "lazy",
                         "decoding": "async"
                       },
@@ -1018,7 +1018,7 @@
                       "tag": "img",
                       "attributes": {
                         "src": "../../assets/images/countries/turkey/regions/turkey-region-bodrum.webp",
-                        "alt": "Замок Святого Петра, яхтенная марина и белые дома Бодрума",
+                        "alt": "Улица Бодрума с белыми домами и цветами",
                         "loading": "lazy",
                         "decoding": "async"
                       },

@@ -32,6 +32,11 @@ const sharedDetails = [
     { text: "delmartravel888@gmail.com", href: "mailto:delmartravel888@gmail.com" },
   ] },
 ];
+export const agencyNotice = {
+  ru: "Уведомление о начале турагентской деятельности № KZ25UWG00006176 от 19.08.2022.",
+  kk: "Турагенттік қызметті бастау туралы хабарлама № KZ25UWG00006176, 19.08.2022 ж.",
+};
+
 export const companyDetails = {
   title: { ru: "Компания деректемелері", kk: "Компания деректемелері" },
   fields: [

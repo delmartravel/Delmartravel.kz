@@ -1,3 +1,5 @@
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
+import { officeAddress } from "@/i18n/generated/kk/features/home/components/footer";
 import { CompanyPageShell } from "@/i18n/generated/kk/features/company/components/company-page-shell";
 
 const officeMapOptions = encodeURIComponent(JSON.stringify({
@@ -10,7 +12,7 @@ const socials = [
   { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/delmar_kz" },
   { name: "TikTok", icon: "tiktok", href: "https://www.tiktok.com/@delmar_kz" },
   { name: "Telegram", icon: "telegram", href: "https://t.me/+77077186699" },
-  { name: "WhatsApp", icon: "whatsapp", href: "https://wa.me/77770316653" },
+  { name: "WhatsApp", icon: "whatsapp", href: personalTour },
 ];
 
 export function ContactsPage() {
@@ -32,6 +34,12 @@ export function ContactsPage() {
       </section>
       <section className="company-contact-socials" aria-labelledby="contact-socials-title">
         <h2 id="contact-socials-title">{"Бізбен байланысыңыз"}</h2>
+        <div className="company-contact-details">
+          <a href="https://2gis.kz/astana/firm/70000001082442688" target="_blank" rel="noopener noreferrer">{officeAddress}</a>
+          <a href="tel:+77770316653">+7 777 031 66 53</a>
+          <a href="tel:+77077186699">+7 707 718 66 99</a>
+          <a href="mailto:delmartravel888@gmail.com">delmartravel888@gmail.com</a>
+        </div>
         <div className="company-contact-socials__links">
           {socials.map(({ name, icon, href }) => (
             <a className={`company-social-button company-social-button--${icon}`} key={icon} href={href} target="_blank" rel="noopener noreferrer">

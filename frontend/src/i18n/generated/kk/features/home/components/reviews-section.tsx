@@ -1,12 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
 
-import { Marquee } from "@/components/ui/marquee";
+import { ReviewLanes } from "@/features/home/components/review-lanes";
 
 import { travelReviews, type TravelReview } from "@/i18n/generated/kk/features/home/data/reviews";
 
 function ReviewCard({ review }: { review: TravelReview }) {
   return (
     <article className="travel-review-card">
+      <div className="travel-review-card__rating"><span aria-hidden="true">★★★★★</span><strong>2ГИС</strong></div>
       {review.image ? (
         <img
           className="travel-review-card__media"
@@ -38,14 +39,14 @@ export function Reviews() {
         <p>{"Del Mar Travel туристерінің оқиғалары"}</p>
       </header>
 
-      <div className="reviews-marquee-section__lanes">
-        <Marquee pauseOnHover repeat={4} className="reviews-marquee reviews-marquee--forward">
+      <ReviewLanes pause={"Қозғалысты тоқтату"} resume={"Қозғалысты жалғастыру"}>
+        <div className="reviews-marquee reviews-marquee--forward"><div>
           {firstRow.map((review) => <ReviewCard key={`${review.name}-${review.destination}`} review={review} />)}
-        </Marquee>
-        <Marquee reverse pauseOnHover repeat={4} className="reviews-marquee reviews-marquee--reverse">
+        </div></div>
+        <div className="reviews-marquee reviews-marquee--reverse"><div>
           {secondRow.map((review) => <ReviewCard key={`${review.name}-${review.destination}`} review={review} />)}
-        </Marquee>
-      </div>
+        </div></div>
+      </ReviewLanes>
     </section>
   );
 }

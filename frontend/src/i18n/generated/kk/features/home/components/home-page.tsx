@@ -6,7 +6,7 @@ import { FloatingHomeHeader } from "@/i18n/generated/kk/features/home/components
 import { Hero } from "@/i18n/generated/kk/features/home/components/hero";
 import { Reviews } from "@/i18n/generated/kk/features/home/components/reviews-section";
 import { FeaturedBanners } from "@/i18n/generated/kk/features/home/components/featured-banners";
-import { Destinations } from "@/i18n/generated/kk/features/home/components/sections";
+import { Destinations, TravelApproach } from "@/i18n/generated/kk/features/home/components/sections";
 
 export function HomePage() {
   return (
@@ -15,6 +15,7 @@ export function HomePage() {
       <Hero />
       <Destinations />
       <FeaturedBanners />
+      <TravelApproach />
       <Reviews />
       <div className="home-partners">
         <CompanyPartners headingLevel="h2" />

@@ -6,6 +6,8 @@ import "./tour-search-notice.css";
 export function TourSearchNotice({ mobile = false, label = "Поиск тура" }: { mobile?: boolean; label?: string }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
+  const enabled = false;
+  if (!enabled) return null;
 
   return (
     <>

@@ -512,3 +512,28 @@
     grid-template-columns: 1fr;
   }
 }
+.country-page-body .country-hero-layout {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.country-page-body .country-hero-layout > .country-hero {
+  grid-area: 1 / 1;
+  width: 100%;
+}
+
+.country-page-body .country-hero-layout > .country-hero-nav {
+  display: grid;
+  grid-area: 2 / 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.country-page-body .country-hero-nav .country-hero-nav__link {
+  grid-area: auto;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  justify-self: stretch;
+}

@@ -1,5 +1,6 @@
 "use client";
 
+import { personalTour } from "@/lib/whatsapp";
 import { useEffect, useRef } from "react";
 
 import { TextAnimate } from "@/components/ui/text-animate";
@@ -129,14 +130,14 @@ export function Hero() {
       <div className="home-hero__main">
         <div className="hero-content">
           <p className="eyebrow">Индивидуальный подбор путешествий</p>
-          <h1>
+          <h1 aria-label="Путешествия, которые остаются в памяти.">
             <em><TextAnimate as="span" by="word" animation="blurInUp" delay={0.08} duration={0.46} once startOnView={false} className="hero-title-animated">Путешествия,</TextAnimate></em>
             <span><TextAnimate as="span" by="word" animation="blurInUp" delay={0.24} duration={0.52} once startOnView={false} className="hero-title-animated">которые остаются</TextAnimate></span>
             <strong><TextAnimate as="span" by="word" animation="blurInUp" delay={0.44} duration={0.46} once startOnView={false} className="hero-title-animated">в памяти.</TextAnimate></strong>
           </h1>
           <p className="hero-text">Подберём отдых под ваш стиль жизни: от премиальных курортов и вилл до семейных путешествий и индивидуальных маршрутов.</p>
           <div className="hero-actions">
-            <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="button button-outline">
+            <a href={personalTour} target="_blank" rel="noopener noreferrer" className="button button-outline">
               <span className="text-sm tracking-wide uppercase dark:font-light">Получить подборку</span>
             </a>
           </div>

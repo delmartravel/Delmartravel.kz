@@ -1,459 +1,9 @@
 [
   {
     "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:8:11",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:8:29",
-    "ru": "https://wa.me/77770316653",
-    "kk": "https://wa.me/77770316653"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:9:11",
-    "ru": "Telegram",
-    "kk": "Telegram"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:9:29",
-    "ru": "https://t.me/+77077186699",
-    "kk": "https://t.me/+77077186699"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:10:11",
-    "ru": "Instagram",
-    "kk": "Instagram"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:10:30",
-    "ru": "https://www.instagram.com/delmar_kz",
-    "kk": "https://www.instagram.com/delmar_kz"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:11:11",
-    "ru": "TikTok",
-    "kk": "TikTok"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:11:27",
-    "ru": "https://www.tiktok.com/@delmar_kz",
-    "kk": "https://www.tiktok.com/@delmar_kz"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:12:11",
-    "ru": "2ГИС",
-    "kk": "2ГИС"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:12:25",
-    "ru": "https://2gis.kz/astana/firm/70000001082442688",
-    "kk": "https://2gis.kz/astana/firm/70000001082442688"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/components/floating-messenger.tsx:41:96",
-    "ru": "Связаться с нами",
-    "kk": "Бізбен байланысу"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:5:23",
-    "ru": "РК, г.Астана, ул. Сыганак, 47, офис 8, БЦ Zhambyl Tower",
-    "kk": "ҚР, Астана қ., Сығанақ көшесі, 47, 8-кеңсе, Zhambyl Tower БО"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:12:15",
-    "ru": "Del Mar Travel",
-    "kk": "Del Mar Travel"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:13:14",
-    "ru": "Премиальный подбор путешествий, отелей и индивидуальных маршрутов по всему миру.",
-    "kk": "Әлемнің түкпір-түкпіріне премиум деңгейдегі саяхаттар, қонақүйлер мен жеке бағыттар таңдаймыз."
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:14:67",
-    "ru": "Соцсети",
-    "kk": "Әлеуметтік желілер"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:23:15",
-    "ru": "Связь",
-    "kk": "Байланыс"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:24:38",
-    "ru": "+7 777 031 66 53",
-    "kk": "+7 777 031 66 53"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:25:38",
-    "ru": "+7 707 718 66 99",
-    "kk": "+7 707 718 66 99"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:26:54",
-    "ru": "delmartravel888@gmail.com",
-    "kk": "delmartravel888@gmail.com"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:29:15",
-    "ru": "Фактический адрес",
-    "kk": "Нақты мекенжай"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:33:54",
-    "ru": "Юридический адрес",
-    "kk": "Заңды мекенжай"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:34:14",
-    "ru": "РК, г. Астана, пр. Кабанбай Батыра, д. 13, ВП 28",
-    "kk": "ҚР, Астана қ., Қабанбай батыр даңғылы, 13-үй, ВП 28"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:59",
-    "ru": "Реквизиты",
-    "kk": "Деректемелер"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:76",
-    "ru": "ТОО «DEL MAR TRAVEL»",
-    "kk": "«DEL MAR TRAVEL» ЖШС"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:103",
-    "ru": "БИН: 220740028941",
-    "kk": "БСН: 220740028941"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:127",
-    "ru": "АО «Kaspi Bank»",
-    "kk": "«Kaspi Bank» АҚ"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:149",
-    "ru": "ИИК: KZ43722S000018027876 KZT",
-    "kk": "ЖСК: KZ43722S000018027876 KZT"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:36:185",
-    "ru": "БИК: CASPKZKA",
-    "kk": "БСК: CASPKZKA"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:38:54",
-    "ru": "Юридическая информация",
-    "kk": "Заңдық ақпарат"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:42:12",
-    "ru": "© Del Mar Travel",
-    "kk": "© Del Mar Travel"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:48:12",
-    "ru": "Instagram",
-    "kk": "Instagram"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:48:50",
-    "ru": "https://www.instagram.com/delmar_kz",
-    "kk": "https://www.instagram.com/delmar_kz"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:49:12",
-    "ru": "TikTok",
-    "kk": "TikTok"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:49:44",
-    "ru": "https://www.tiktok.com/@delmar_kz",
-    "kk": "https://www.tiktok.com/@delmar_kz"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:50:12",
-    "ru": "Telegram",
-    "kk": "Telegram"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/footer.tsx:50:48",
-    "ru": "https://t.me/+77077186699",
-    "kk": "https://t.me/+77077186699"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:20:42",
-    "ru": "Главная навигация",
-    "kk": "Негізгі навигация"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:21:26",
-    "ru": "Главная",
-    "kk": "Басты бет"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:29:44",
-    "ru": "RU",
-    "kk": "RU"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:29:62",
-    "ru": "KZ",
-    "kk": "KZ"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:29:80",
-    "ru": "EN",
-    "kk": "EN"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/header.tsx:32:29",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:66:20",
-    "ru": "Открыть меню",
-    "kk": "Мәзірді ашу"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:76:82",
-    "ru": "Закрыть меню",
-    "kk": "Мәзірді жабу"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:77:122",
-    "ru": "Навигация",
-    "kk": "Навигация"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:79:21",
-    "ru": "Меню",
-    "kk": "Мәзір"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:80:105",
-    "ru": "Закрыть меню",
-    "kk": "Мәзірді жабу"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:85:63",
-    "ru": "Мобильная навигация",
-    "kk": "Мобильді навигация"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:86:46",
-    "ru": "Главная",
-    "kk": "Басты бет"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:87:71",
-    "ru": "Направления",
-    "kk": "Бағыттар"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:91:26",
-    "ru": "О нас",
-    "kk": "Біз туралы"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:102:23",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
-  },
-  {
-    "section": 2,
-    "id": "frontend/src/features/home/components/mobile-menu.tsx:107:71",
-    "ru": "Выбор языка",
-    "kk": "Тілді таңдау"
-  },
-  {
-    "section": 2,
     "id": "frontend/src/styles/legacy-home.css:64754",
     "ru": "WA",
     "kk": "WA"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/destinations-menu.tsx:48:9",
-    "ru": "Направления",
-    "kk": "Бағыттар"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/destinations-menu.tsx:50:88",
-    "ru": "Страны",
-    "kk": "Елдер"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:131:34",
-    "ru": "Индивидуальный подбор путешествий",
-    "kk": "Саяхатты жеке таңдау"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:133:157",
-    "ru": "Путешествия,",
-    "kk": "Есте"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:134:159",
-    "ru": "которые остаются",
-    "kk": "сақталатын"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:135:161",
-    "ru": "в памяти.",
-    "kk": "саяхаттар."
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:137:36",
-    "ru": "Подберём отдых под ваш стиль жизни: от премиальных курортов и вилл до семейных путешествий и индивидуальных маршрутов.",
-    "kk": "Өмір салтыңызға сай демалыс таңдаймыз: премиум курорттар мен виллалардан бастап отбасылық саяхаттар мен жеке маршруттарға дейін."
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:140:81",
-    "ru": "Получить подборку",
-    "kk": "Ұсыныстар алу"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:146:66",
-    "ru": "Направления",
-    "kk": "Бағыттар"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/hero.tsx:146:106",
-    "ru": "↓",
-    "kk": "↓"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/reviews-section.tsx:25:9",
-    "ru": "Отзыв в 2ГИС",
-    "kk": "2ГИС-тегі пікір"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/reviews-section.tsx:39:13",
-    "ru": "Нас выбирают",
-    "kk": "Бізді таңдайды"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/reviews-section.tsx:39:31",
-    "ru": "и возвращаются.",
-    "kk": "және қайта оралады."
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/reviews-section.tsx:40:12",
-    "ru": "Истории туристов Del Mar Travel",
-    "kk": "Del Mar Travel туристерінің оқиғалары"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:12:66",
-    "ru": "Направления",
-    "kk": "Бағыттар"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:13:15",
-    "ru": "Выберите направление",
-    "kk": "Бағытты таңдаңыз"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:14:36",
-    "ru": "10 стран",
-    "kk": "10 ел"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:38:13",
-    "ru": "Не знаете,",
-    "kk": "Қайда барарыңызды"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:38:29",
-    "ru": "куда отправиться?",
-    "kk": "білмей жүрсіз бе?"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:40:14",
-    "ru": "Напишите нам — подберём несколько вариантов под ваши даты, бюджет и стиль отдыха.",
-    "kk": "Бізге жазыңыз — сапар күндеріңізге, бюджетіңізге және демалыс стиліңізге сай бірнеше нұсқа ұсынамыз."
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:48:19",
-    "ru": "Написать в",
-    "kk": "Хабарласу:"
-  },
-  {
-    "section": 3,
-    "id": "frontend/src/features/home/components/sections.tsx:48:62",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
   },
   {
     "section": 3,
@@ -904,54 +454,6 @@
     "id": "frontend/src/features/home/data.ts:38:27",
     "ru": "Остаёмся на связи до возвращения домой.",
     "kk": "Үйге оралғанға дейін байланыста боламыз."
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:135:18",
-    "ru": "Scrollable card stack",
-    "kk": "Айналдыруға болатын карточкалар"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:141:20",
-    "ru": "Стопка направлений",
-    "kk": "Бағыттар топтамасы"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:253:12",
-    "ru": "Выбрано направление ${currentIndex + 1} из ${items.length}. Для переключения используйте кнопки.",
-    "kk": "${items.length} бағыттың ішінен таңдалғаны — №${currentIndex + 1}. Ауыстыру үшін түймелерді пайдаланыңыз."
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:257:64",
-    "ru": "Управление направлениями",
-    "kk": "Бағыттарды басқару"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:277:89",
-    "ru": "Предыдущее направление",
-    "kk": "Алдыңғы бағыт"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:280:89",
-    "ru": "Следующее направление",
-    "kk": "Келесі бағыт"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:284:87",
-    "ru": "Перейти к направлению ${items[currentIndex]?.name}",
-    "kk": "Бағытқа өту — ${items[currentIndex]?.name}"
-  },
-  {
-    "section": 4,
-    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:285:21",
-    "ru": "Перейти",
-    "kk": "Өту"
   },
   {
     "section": 4,
@@ -6162,138 +5664,6 @@
     "kk": "Грузин әскери жолының бойында ыңғайлы орналасқандықтан, Гудауриді Кавказды аралайтын экскурсия бағыттарына жиі қосады."
   },
   {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:5:29",
-    "ru": "Раннее бронирование Турции 2027",
-    "kk": "Түркияға 2027 жылға ерте брондау"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:8:12",
-    "ru": "Regnum Carya 5★",
-    "kk": "Regnum Carya 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:8:41",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:9:12",
-    "ru": "Cullinan Belek 5★",
-    "kk": "Cullinan Belek 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:9:43",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:10:12",
-    "ru": "Maxx Royal Belek 5★",
-    "kk": "Maxx Royal Belek 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:10:45",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:11:12",
-    "ru": "Regnum The Crown 5★",
-    "kk": "Regnum The Crown 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:11:45",
-    "ru": "Белек · Новый премиальный комплекс",
-    "kk": "Белек · Жаңа премиум кешен"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:12:12",
-    "ru": "NG Phaselis Bay 5★",
-    "kk": "NG Phaselis Bay 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:12:44",
-    "ru": "Кемер · Природа и премиум",
-    "kk": "Кемер · Табиғат пен премиум демалыс"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:13:12",
-    "ru": "Rixos Premium Belek 5★",
-    "kk": "Rixos Premium Belek 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:13:48",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:14:12",
-    "ru": "Maxx Royal Kemer 5★",
-    "kk": "Maxx Royal Kemer 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:14:45",
-    "ru": "Кемер",
-    "kk": "Кемер"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:15:12",
-    "ru": "Gloria Serenity Resort 5★",
-    "kk": "Gloria Serenity Resort 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:15:51",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:16:12",
-    "ru": "ETHNO Belek 5★",
-    "kk": "ETHNO Belek 5★"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:16:40",
-    "ru": "Белек",
-    "kk": "Белек"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:22:83",
-    "ru": "Отели Турции",
-    "kk": "Түркия қонақүйлері"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:31:179",
-    "ru": "Подобрать тур в ${title} через WhatsApp",
-    "kk": "WhatsApp арқылы ${title} қонақүйіне тур таңдау"
-  },
-  {
-    "section": 7,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:32:17",
-    "ru": "Подобрать тур",
-    "kk": "Тур таңдау"
-  },
-  {
     "section": 8,
     "id": "frontend/src/features/search/components/search-page.tsx:23:158",
     "ru": "Поиск тура",
@@ -7068,178 +6438,10 @@
     "kk": "https:"
   },
   {
-    "section": 9,
-    "id": "frontend/src/features/home/components/tour-search-notice.tsx:6:60",
-    "ru": "Поиск тура",
-    "kk": "Тур іздеу"
-  },
-  {
-    "section": 9,
-    "id": "frontend/src/features/home/components/tour-search-notice.tsx:29:28",
-    "ru": "В разработке",
-    "kk": "Әзірленуде"
-  },
-  {
-    "section": 9,
-    "id": "frontend/src/features/home/components/tour-search-notice.tsx:30:66",
-    "ru": "Закрыть окно",
-    "kk": "Терезені жабу"
-  },
-  {
-    "section": 9,
-    "id": "frontend/src/features/home/components/tour-search-notice.tsx:30:81",
-    "ru": "×",
-    "kk": "×"
-  },
-  {
     "section": 10,
     "id": "frontend/src/features/company/components/company-page-shell.tsx:17:40",
     "ru": "Del Mar Travel",
     "kk": "Del Mar Travel"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:11:72",
-    "ru": "Почему наши клиенты доверяют нам",
-    "kk": "Клиенттер бізге неге сенеді?"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:13:49",
-    "ru": "Del Mar Travel — туристическое агентство в Астане. Мы организуем семейный отдых, поездки вдвоём и индивидуальные путешествия. Подбираем отели, перелёты и трансферы, помогаем с визами и подготовкой к поездке.",
-    "kk": "Del Mar Travel — Астанадағы туристік агенттік. Отбасылық демалыс, жұптарға арналған және жеке сапарлар ұйымдастырамыз. Қонақүй, әуе рейсі мен трансфер таңдап, виза алуға және сапарға дайындалуға көмектесеміз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:14:54",
-    "ru": "Del Mar Travel в цифрах",
-    "kk": "Del Mar Travel сандармен"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:15:49",
-    "ru": "лет опыта",
-    "kk": "жылдық тәжірибе"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:15:67",
-    "ru": "15+",
-    "kk": "15+"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:16:49",
-    "ru": "стран для отдыха",
-    "kk": "демалуға болатын ел"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:16:74",
-    "ru": "30+",
-    "kk": "30+"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:17:49",
-    "ru": "организованных поездок",
-    "kk": "ұйымдастырылған сапар"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:17:80",
-    "ru": "10 000+",
-    "kk": "10 000+"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:20:47",
-    "ru": "Чем мы помогаем",
-    "kk": "Қандай көмек көрсетеміз?"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:22:21",
-    "ru": "Подбираем туры и отели с учётом ваших пожеланий.",
-    "kk": "Тілегіңізге сай тур мен қонақүй таңдаймыз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:23:21",
-    "ru": "Продумываем перелёты и трансферы.",
-    "kk": "Ұшу мен трансферді алдын ала жоспарлаймыз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:24:21",
-    "ru": "Помогаем с визами и подготовкой к поездке.",
-    "kk": "Виза алуға және сапарға дайындалуға көмектесеміз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:25:21",
-    "ru": "Остаёмся на связи во время путешествия.",
-    "kk": "Сапар кезінде байланыста боламыз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:29:47",
-    "ru": "Почему с нами удобно",
-    "kk": "Бізбен саяхаттау неге ыңғайлы?"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:31:21",
-    "ru": "Объясняем, почему рекомендуем именно этот отель.",
-    "kk": "Неліктен осы қонақүйді ұсынатынымызды түсіндіреміз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:32:21",
-    "ru": "Заранее рассказываем об особенностях маршрута и отдыха.",
-    "kk": "Бағыт пен демалыс ерекшеліктерін алдын ала айтамыз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:33:21",
-    "ru": "Продолжаем заниматься вашей поездкой после бронирования.",
-    "kk": "Брондағаннан кейін де сапарыңызды ұйымдастыруды жалғастырамыз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:35:52",
-    "ru": "Мы хотим, чтобы за следующим путешествием вы возвращались к людям, которые уже знают ваши предпочтения.",
-    "kk": "Келесі сапарыңызды да талғамыңызды білетін мамандарымызға сеніп тапсырсаңыз дейміз."
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:38:134",
-    "ru": "Написать в",
-    "kk": "Жазу:"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:38:177",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:38:225",
-    "ru": "↗",
-    "kk": "↗"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:39:18",
-    "ru": "или позвоните:",
-    "kk": "немесе қоңырау шалыңыз:"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/company-page.tsx:39:60",
-    "ru": "+7 777 031 66 53",
-    "kk": "+7 777 031 66 53"
   },
   {
     "section": 10,
@@ -7465,90 +6667,6 @@
   },
   {
     "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:10:11",
-    "ru": "Instagram",
-    "kk": "Instagram"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:10:49",
-    "ru": "https://www.instagram.com/delmar_kz",
-    "kk": "https://www.instagram.com/delmar_kz"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:11:11",
-    "ru": "TikTok",
-    "kk": "TikTok"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:11:43",
-    "ru": "https://www.tiktok.com/@delmar_kz",
-    "kk": "https://www.tiktok.com/@delmar_kz"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:12:11",
-    "ru": "Telegram",
-    "kk": "Telegram"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:12:47",
-    "ru": "https://t.me/+77077186699",
-    "kk": "https://t.me/+77077186699"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:13:11",
-    "ru": "WhatsApp",
-    "kk": "WhatsApp"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:13:47",
-    "ru": "https://wa.me/77770316653",
-    "kk": "https://wa.me/77770316653"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:22:37",
-    "ru": "Наш офис на карте",
-    "kk": "Кеңсеміз картада"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:23:109",
-    "ru": "Открыть в 2ГИС",
-    "kk": "2GIS картасында ашу"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:23:149",
-    "ru": "↗",
-    "kk": "↗"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:26:17",
-    "ru": "Расположение офиса Del Mar Travel в Астане",
-    "kk": "Астанадағы Del Mar Travel кеңсесінің орналасқан жері"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:27:16",
-    "ru": "https://widgets.2gis.com/widget?type=firmsonmap&options=${officeMapOptions}",
-    "kk": "https://widgets.2gis.com/widget?type=firmsonmap&options=${officeMapOptions}"
-  },
-  {
-    "section": 10,
-    "id": "frontend/src/features/company/components/contacts-page.tsx:34:40",
-    "ru": "Мы на связи",
-    "kk": "Бізбен байланысыңыз"
-  },
-  {
-    "section": 10,
     "id": "frontend/src/features/company/components/team-page.tsx:8:11",
     "ru": "Серик",
     "kk": "Серик"
@@ -7702,258 +6820,6 @@
     "id": "frontend/src/features/home/components/company-menu.tsx:46:9",
     "ru": "О нас",
     "kk": "Біз туралы"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:14:37",
-    "ru": "Политика конфиденциальности",
-    "kk": "Құпиялылық саясаты"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:15:28",
-    "ru": "Пользовательское соглашение",
-    "kk": "Пайдаланушы келісімі"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:16:38",
-    "ru": "Реквизиты компании",
-    "kk": "Компания деректемелері"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:22:19",
-    "ru": "Язык документа",
-    "kk": "Құжат тілі"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:22:44",
-    "ru": "Документ будет доступен после утверждения.",
-    "kk": "Құжат бекітілгеннен кейін қолжетімді болады."
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:22:100",
-    "ru": "Редакция",
-    "kk": "Редакция"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:22:127",
-    "ru": "Дата вступления в силу",
-    "kk": "Күшіне ену күні"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:22:162",
-    "ru": "Будет указано после утверждения",
-    "kk": "Бекітілгеннен кейін көрсетіледі"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:23:19",
-    "ru": "Құжат тілі",
-    "kk": "Құжат тілі"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:23:40",
-    "ru": "Құжат бекітілгеннен кейін қолжетімді болады.",
-    "kk": "Құжат бекітілгеннен кейін қолжетімді болады."
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:23:98",
-    "ru": "Редакция",
-    "kk": "Редакция"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:23:125",
-    "ru": "Күшіне ену күні",
-    "kk": "Күшіне ену күні"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:23:153",
-    "ru": "Бекітілгеннен кейін көрсетіледі",
-    "kk": "Бекітілгеннен кейін көрсетіледі"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:27:18",
-    "ru": "Телефоны",
-    "kk": "Телефондар"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:28:13",
-    "ru": "+7 707 718 66 99",
-    "kk": "+7 707 718 66 99"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:28:39",
-    "ru": "tel:+77077186699",
-    "kk": "tel:+77077186699"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:29:13",
-    "ru": "+7 777 031 66 53",
-    "kk": "+7 777 031 66 53"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:29:39",
-    "ru": "tel:+77770316653",
-    "kk": "tel:+77770316653"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:31:18",
-    "ru": "Электронная почта",
-    "kk": "Электрондық пошта"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:32:13",
-    "ru": "delmartravel888@gmail.com",
-    "kk": "delmartravel888@gmail.com"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:32:48",
-    "ru": "mailto:delmartravel888@gmail.com",
-    "kk": "mailto:delmartravel888@gmail.com"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:36:16",
-    "ru": "Реквизиты компании",
-    "kk": "Компания деректемелері"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:38:20",
-    "ru": "Наименование",
-    "kk": "Атауы"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:38:63",
-    "ru": "ТОО «DEL MAR TRAVEL»",
-    "kk": "«DEL MAR TRAVEL» ЖШС"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:39:20",
-    "ru": "БИН",
-    "kk": "БСН"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:39:46",
-    "ru": "220740028941",
-    "kk": "220740028941"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:40:20",
-    "ru": "Юридический адрес",
-    "kk": "Заңды мекенжайы"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:40:78",
-    "ru": "Республика Казахстан, г. Астана, пр. Кабанбай Батыра, д. 13, ВП 28.",
-    "kk": "Қазақстан Республикасы, Астана қ., Қабанбай батыр даңғылы, 13-үй, 28-тұрғын емес үй-жай."
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:41:20",
-    "ru": "Фактический адрес",
-    "kk": "Нақты мекенжайы"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:41:78",
-    "ru": "Республика Казахстан, г. Астана, ул. Сыганак, д. 47, офис 8.",
-    "kk": "Қазақстан Республикасы, Астана қ., Сығанақ көшесі, 47-үй, 8-кеңсе."
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:43:20",
-    "ru": "Банк",
-    "kk": "Банк"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:43:48",
-    "ru": "Kaspi Bank",
-    "kk": "Kaspi Bank"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:44:20",
-    "ru": "Расчётный счёт",
-    "kk": "Есеп айырысу шоты"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:44:71",
-    "ru": "KZ43722S000018027876",
-    "kk": "KZ43722S000018027876"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:45:20",
-    "ru": "БИК",
-    "kk": "БСК"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/content.ts:45:46",
-    "ru": "CASPKZKA",
-    "kk": "CASPKZKA"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:23:111",
-    "ru": "Русский",
-    "kk": "Орысша"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:24:124",
-    "ru": "Қазақша",
-    "kk": "Қазақша"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:30:37",
-    "ru": "Жоба · бекітуге ұсынылған",
-    "kk": "Жоба · бекітуге ұсынылған"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:30:67",
-    "ru": "Черновик · на согласовании",
-    "kk": "Жоба · бекітуге ұсынылған"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:62:72",
-    "ru": "Заңдық ақпарат",
-    "kk": "Заңдық ақпарат"
-  },
-  {
-    "section": 11,
-    "id": "frontend/src/features/legal/legal-page.tsx:62:91",
-    "ru": "Юридическая информация",
-    "kk": "Заңдық ақпарат"
   },
   {
     "section": 11,
@@ -9181,12 +8047,6 @@
   },
   {
     "section": 13,
-    "id": "frontend/src/app/pages/search/index.html/page.tsx:3:34",
-    "ru": "Поиск тура",
-    "kk": "Тур іздеу"
-  },
-  {
-    "section": 13,
     "id": "frontend/src/app/pages/search/page.tsx:3:34",
     "ru": "Поиск тура",
     "kk": "Тур іздеу"
@@ -9220,12 +8080,6 @@
     "id": "frontend/src/features/company/components/team-page.tsx:73:25",
     "ru": "Кот на аватарке веб-разработчика",
     "kk": "Веб-әзірлеушінің аватарындағы мысық"
-  },
-  {
-    "section": 13,
-    "id": "frontend/src/features/home/components/header.tsx:17:71",
-    "ru": "Del Mar Travel",
-    "kk": "Del Mar Travel"
   },
   {
     "section": 13,
@@ -10128,15 +8982,1305 @@
     "kk": "Шолу дөңгелегі мен Батумидің кешкі жағалауы"
   },
   {
-    "section": 14,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:31:24",
-    "ru": "https://wa.me/77770316653?text=${encodeURIComponent(`Здравствуйте! Интересует раннее бронирование на 2027 год в отеле ${title} (Турция).`)}",
-    "kk": "https://wa.me/77770316653?text=${encodeURIComponent(`Сәлеметсіз бе! 2027 жылға ${title} (Түркия) қонақүйін ерте брондау туралы білгім келеді.`)}"
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:14:37",
+    "ru": "Политика конфиденциальности",
+    "kk": "Құпиялылық саясаты"
   },
   {
-    "section": 14,
-    "id": "frontend/src/features/home/components/featured-banners.tsx:31:77",
-    "ru": "Здравствуйте! Интересует раннее бронирование на 2027 год в отеле ${title} (Турция).",
-    "kk": "Сәлеметсіз бе! 2027 жылға ${title} (Түркия) қонақүйін ерте брондау туралы білгім келеді."
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:15:28",
+    "ru": "Пользовательское соглашение",
+    "kk": "Пайдаланушы келісімі"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:16:38",
+    "ru": "Реквизиты компании",
+    "kk": "Компания деректемелері"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:22:19",
+    "ru": "Язык документа",
+    "kk": "Құжат тілі"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:22:44",
+    "ru": "Документ будет доступен после утверждения.",
+    "kk": "Құжат бекітілгеннен кейін қолжетімді болады."
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:22:100",
+    "ru": "Редакция",
+    "kk": "Редакция"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:22:127",
+    "ru": "Дата вступления в силу",
+    "kk": "Күшіне ену күні"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:22:162",
+    "ru": "Будет указано после утверждения",
+    "kk": "Бекітілгеннен кейін көрсетіледі"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:23:19",
+    "ru": "Құжат тілі",
+    "kk": "Құжат тілі"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:23:40",
+    "ru": "Құжат бекітілгеннен кейін қолжетімді болады.",
+    "kk": "Құжат бекітілгеннен кейін қолжетімді болады."
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:23:98",
+    "ru": "Редакция",
+    "kk": "Редакция"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:23:125",
+    "ru": "Күшіне ену күні",
+    "kk": "Күшіне ену күні"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:23:153",
+    "ru": "Бекітілгеннен кейін көрсетіледі",
+    "kk": "Бекітілгеннен кейін көрсетіледі"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:27:18",
+    "ru": "Телефоны",
+    "kk": "Телефондар"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:28:13",
+    "ru": "+7 707 718 66 99",
+    "kk": "+7 707 718 66 99"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:28:39",
+    "ru": "tel:+77077186699",
+    "kk": "tel:+77077186699"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:29:13",
+    "ru": "+7 777 031 66 53",
+    "kk": "+7 777 031 66 53"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:29:39",
+    "ru": "tel:+77770316653",
+    "kk": "tel:+77770316653"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:31:18",
+    "ru": "Электронная почта",
+    "kk": "Электрондық пошта"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:32:13",
+    "ru": "delmartravel888@gmail.com",
+    "kk": "delmartravel888@gmail.com"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:32:48",
+    "ru": "mailto:delmartravel888@gmail.com",
+    "kk": "mailto:delmartravel888@gmail.com"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:41:16",
+    "ru": "Реквизиты компании",
+    "kk": "Компания деректемелері"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:43:20",
+    "ru": "Наименование",
+    "kk": "Атауы"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:43:63",
+    "ru": "ТОО «DEL MAR TRAVEL»",
+    "kk": "«DEL MAR TRAVEL» ЖШС"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:44:20",
+    "ru": "БИН",
+    "kk": "БСН"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:44:46",
+    "ru": "220740028941",
+    "kk": "220740028941"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:45:20",
+    "ru": "Юридический адрес",
+    "kk": "Заңды мекенжайы"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:45:78",
+    "ru": "Республика Казахстан, г. Астана, пр. Кабанбай Батыра, д. 13, ВП 28.",
+    "kk": "Қазақстан Республикасы, Астана қ., Қабанбай батыр даңғылы, 13-үй, 28-тұрғын емес үй-жай."
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:46:20",
+    "ru": "Фактический адрес",
+    "kk": "Нақты мекенжайы"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:46:78",
+    "ru": "Республика Казахстан, г. Астана, ул. Сыганак, д. 47, офис 8.",
+    "kk": "Қазақстан Республикасы, Астана қ., Сығанақ көшесі, 47-үй, 8-кеңсе."
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:48:20",
+    "ru": "Банк",
+    "kk": "Банк"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:48:32",
+    "ru": "Банк",
+    "kk": "Банк"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:48:48",
+    "ru": "Kaspi Bank",
+    "kk": "Kaspi Bank"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:49:20",
+    "ru": "Расчётный счёт",
+    "kk": "Есеп айырысу шоты"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:49:71",
+    "ru": "KZ43722S000018027876",
+    "kk": "KZ43722S000018027876"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:50:20",
+    "ru": "БИК",
+    "kk": "БСК"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/content.ts:50:46",
+    "ru": "CASPKZKA",
+    "kk": "CASPKZKA"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:23:111",
+    "ru": "Русский",
+    "kk": "Орысша"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:24:124",
+    "ru": "Қазақша",
+    "kk": "Қазақша"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:30:37",
+    "ru": "Жоба · бекітуге ұсынылған",
+    "kk": "Жоба · бекітуге ұсынылған"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:30:67",
+    "ru": "Черновик · на согласовании",
+    "kk": "Жоба · бекітуге ұсынылған"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:65:72",
+    "ru": "Заңдық ақпарат",
+    "kk": "Заңдық ақпарат"
+  },
+  {
+    "section": 11,
+    "id": "frontend/src/features/legal/legal-page.tsx:65:91",
+    "ru": "Юридическая информация",
+    "kk": "Заңдық ақпарат"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/lib/whatsapp.ts:6:38",
+    "ru": "Здравствуйте! Хочу получить персональную подборку тура.",
+    "kk": "Сәлеметсіз бе! Маған жеке тур таңдауға көмектесіңізші."
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:9:11",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:10:11",
+    "ru": "Telegram",
+    "kk": "Telegram"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:10:29",
+    "ru": "https://t.me/+77077186699",
+    "kk": "https://t.me/+77077186699"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:11:11",
+    "ru": "Instagram",
+    "kk": "Instagram"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:11:30",
+    "ru": "https://www.instagram.com/delmar_kz",
+    "kk": "https://www.instagram.com/delmar_kz"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:12:11",
+    "ru": "TikTok",
+    "kk": "TikTok"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:12:27",
+    "ru": "https://www.tiktok.com/@delmar_kz",
+    "kk": "https://www.tiktok.com/@delmar_kz"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:13:11",
+    "ru": "2ГИС",
+    "kk": "2ГИС"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:13:25",
+    "ru": "https://2gis.kz/astana/firm/70000001082442688",
+    "kk": "https://2gis.kz/astana/firm/70000001082442688"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/floating-messenger.tsx:42:96",
+    "ru": "Связаться с нами",
+    "kk": "Бізбен байланысу"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:135:18",
+    "ru": "Направления",
+    "kk": "Бағыттар"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:141:20",
+    "ru": "Стопка направлений",
+    "kk": "Бағыттар топтамасы"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:253:12",
+    "ru": "Выбрано направление ${currentIndex + 1} из ${items.length}. Для переключения используйте кнопки.",
+    "kk": "${items.length} бағыттың ішінен таңдалғаны — №${currentIndex + 1}. Ауыстыру үшін түймелерді пайдаланыңыз."
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:257:64",
+    "ru": "Управление направлениями",
+    "kk": "Бағыттарды басқару"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:277:89",
+    "ru": "Предыдущее направление",
+    "kk": "Алдыңғы бағыт"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:280:89",
+    "ru": "Следующее направление",
+    "kk": "Келесі бағыт"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:284:87",
+    "ru": "Перейти к направлению ${items[currentIndex]?.name}",
+    "kk": "Бағытқа өту — ${items[currentIndex]?.name}"
+  },
+  {
+    "section": 4,
+    "id": "frontend/src/components/smoothui/scrollable-card-stack/index.tsx:285:21",
+    "ru": "Перейти",
+    "kk": "Өту"
+  },
+  {
+    "section": 13,
+    "id": "frontend/src/features/home/components/header.tsx:19:71",
+    "ru": "Del Mar Travel",
+    "kk": "Del Mar Travel"
+  },
+  {
+    "section": 13,
+    "id": "frontend/src/features/home/components/header.tsx:21:52",
+    "ru": "Del Mar Travel",
+    "kk": "Del Mar Travel"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/header.tsx:22:42",
+    "ru": "Главная навигация",
+    "kk": "Негізгі навигация"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/header.tsx:23:26",
+    "ru": "Главная",
+    "kk": "Басты бет"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/header.tsx:26:35",
+    "ru": "Экскурсии",
+    "kk": "Экскурсиялар"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/header.tsx:34:29",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:66:20",
+    "ru": "Открыть меню",
+    "kk": "Мәзірді ашу"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:76:82",
+    "ru": "Закрыть меню",
+    "kk": "Мәзірді жабу"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:77:122",
+    "ru": "Навигация",
+    "kk": "Навигация мәзірі"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:79:21",
+    "ru": "Меню",
+    "kk": "Мәзір"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:80:105",
+    "ru": "Закрыть меню",
+    "kk": "Мәзірді жабу"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:85:63",
+    "ru": "Мобильная навигация",
+    "kk": "Мобильді навигация"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:86:46",
+    "ru": "Главная",
+    "kk": "Басты бет"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:87:71",
+    "ru": "Направления",
+    "kk": "Бағыттар"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:89:46",
+    "ru": "Экскурсии",
+    "kk": "Экскурсиялар"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:91:26",
+    "ru": "О нас",
+    "kk": "Біз туралы"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/mobile-menu.tsx:102:23",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:132:34",
+    "ru": "Индивидуальный подбор путешествий",
+    "kk": "Саяхатты жеке таңдау"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/hero.tsx:133:26",
+    "ru": "Путешествия, которые остаются в памяти.",
+    "kk": "Есте сақталатын саяхаттар."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:134:157",
+    "ru": "Путешествия,",
+    "kk": "Есте"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:135:159",
+    "ru": "которые остаются",
+    "kk": "сақталатын"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:136:161",
+    "ru": "в памяти.",
+    "kk": "саяхаттар."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:138:36",
+    "ru": "Подберём отдых под ваш стиль жизни: от премиальных курортов и вилл до семейных путешествий и индивидуальных маршрутов.",
+    "kk": "Өмір салтыңызға сай демалыс таңдаймыз: премиум курорттар мен виллалардан бастап отбасылық саяхаттар мен жеке маршруттарға дейін."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:141:81",
+    "ru": "Получить подборку",
+    "kk": "Ұсыныстар алу"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:147:66",
+    "ru": "Направления",
+    "kk": "Бағыттар"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/hero.tsx:147:106",
+    "ru": "↓",
+    "kk": "↓"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:13:66",
+    "ru": "Направления",
+    "kk": "Бағыттар"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:14:15",
+    "ru": "Выберите направление",
+    "kk": "Бағытты таңдаңыз"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:15:36",
+    "ru": "10 стран",
+    "kk": "10 ел"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:38:38",
+    "ru": "Наш подход к путешествиям",
+    "kk": "Саяхатқа деген көзқарасымыз"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:41:15",
+    "ru": "Персональный подбор",
+    "kk": "Жеке таңдау"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:42:14",
+    "ru": "Учитываем ваши пожелания, стиль отдыха и бюджет.",
+    "kk": "Сіздің тілектеріңізді, демалыс стиліңізді және бюджетіңізді ескереміз."
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:45:15",
+    "ru": "Экспертный подход",
+    "kk": "Сарапшылық көзқарас"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:46:14",
+    "ru": "Сравниваем отели и предложения, помогая сделать правильный выбор.",
+    "kk": "Дұрыс таңдау жасауға көмектесу үшін қонақүйлер мен ұсыныстарды салыстырамыз."
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:49:15",
+    "ru": "Забота о деталях",
+    "kk": "Әрбір ұсақ-түйекке көңіл бөлу"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/sections.tsx:50:14",
+    "ru": "Сопровождаем вас от планирования до возвращения домой.",
+    "kk": "Сапарды жоспарлаудан бастап үйге оралғанға дейін сізге қолдау көрсетеміз."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:61:13",
+    "ru": "Не знаете,",
+    "kk": "Қайда барарыңызды"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:61:29",
+    "ru": "куда отправиться?",
+    "kk": "білмей жүрсіз бе?"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:63:14",
+    "ru": "Напишите нам — подберём несколько вариантов под ваши даты, бюджет и стиль отдыха.",
+    "kk": "Бізге жазыңыз — сапар күндеріңізге, бюджетіңізге және демалыс стиліңізге сай бірнеше нұсқа ұсынамыз."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:71:19",
+    "ru": "Написать в",
+    "kk": "Хабарласу:"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/sections.tsx:71:62",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:25:9",
+    "ru": "Отзыв в 2ГИС",
+    "kk": "2ГИС-тегі пікір"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:39:13",
+    "ru": "Нас выбирают",
+    "kk": "Бізді таңдайды"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:39:31",
+    "ru": "и возвращаются.",
+    "kk": "және қайта оралады."
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:40:12",
+    "ru": "Истории туристов Del Mar Travel",
+    "kk": "Del Mar Travel туристерінің оқиғалары"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:43:26",
+    "ru": "Остановить движение",
+    "kk": "Қозғалысты тоқтату"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/reviews-section.tsx:43:55",
+    "ru": "Продолжить движение",
+    "kk": "Қозғалысты жалғастыру"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:5:29",
+    "ru": "Раннее бронирование Турции 2027",
+    "kk": "Түркияға 2027 жылға ерте брондау"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:8:34",
+    "ru": "Regnum Carya 5★",
+    "kk": "Regnum Carya 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:8:63",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:9:36",
+    "ru": "Cullinan Belek 5★",
+    "kk": "Cullinan Belek 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:9:67",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:10:38",
+    "ru": "Maxx Royal Belek 5★",
+    "kk": "Maxx Royal Belek 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:10:71",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:11:38",
+    "ru": "Regnum The Crown 5★",
+    "kk": "Regnum The Crown 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:11:71",
+    "ru": "Белек · Новый премиальный комплекс",
+    "kk": "Белек · Жаңа премиум кешен"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:12:37",
+    "ru": "NG Phaselis Bay 5★",
+    "kk": "NG Phaselis Bay 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:12:69",
+    "ru": "Кемер · Природа и премиум",
+    "kk": "Кемер · Табиғат пен премиум демалыс"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:13:41",
+    "ru": "Rixos Premium Belek 5★",
+    "kk": "Rixos Premium Belek 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:13:77",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:14:38",
+    "ru": "Maxx Royal Kemer 5★",
+    "kk": "Maxx Royal Kemer 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:14:71",
+    "ru": "Кемер",
+    "kk": "Кемер"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:15:44",
+    "ru": "Gloria Serenity Resort 5★",
+    "kk": "Gloria Serenity Resort 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:15:83",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:16:33",
+    "ru": "ETHNO Belek 5★",
+    "kk": "ETHNO Belek 5★"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:16:61",
+    "ru": "Белек",
+    "kk": "Белек"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:20:20",
+    "ru": "Песчаный пляж",
+    "kk": "Құмды жағажай"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:20:37",
+    "ru": "15 горок",
+    "kk": "15 сырғанақ"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:21:22",
+    "ru": "9 открытых бассейнов",
+    "kk": "9 ашық бассейн"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:21:46",
+    "ru": "Два пирса",
+    "kk": "Екі пирс"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:22:24",
+    "ru": "Гольф",
+    "kk": "Гольф"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:22:33",
+    "ru": "9 теннисных кортов",
+    "kk": "9 теннис корты"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:23:24",
+    "ru": "Бассейн с волнами",
+    "kk": "Толқынды бассейн"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:23:45",
+    "ru": "Спа",
+    "kk": "Спа"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:24:23",
+    "ru": "Две бухты",
+    "kk": "Екі шығанақ"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:24:36",
+    "ru": "7 горок",
+    "kk": "7 сырғанақ"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:25:27",
+    "ru": "Песчаный пляж",
+    "kk": "Құмды жағажай"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:25:44",
+    "ru": "Клуб Rixy",
+    "kk": "Rixy клубы"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:26:24",
+    "ru": "Три пляжа",
+    "kk": "Үш жағажай"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:26:37",
+    "ru": "Бассейн с морской водой",
+    "kk": "Теңіз суы бар бассейн"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:27:30",
+    "ru": "Гольф",
+    "kk": "Гольф"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:27:39",
+    "ru": "Детские клубы",
+    "kk": "Балалар клубтары"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:28:19",
+    "ru": "15 горок",
+    "kk": "15 сырғанақ"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:28:31",
+    "ru": "Семейные люксы",
+    "kk": "Отбасылық люкстер"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:34:83",
+    "ru": "Отели Турции",
+    "kk": "Түркия қонақүйлері"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:44:61",
+    "ru": "Подобрать тур в ${title}",
+    "kk": "${title} қонақүйіне тур таңдау"
+  },
+  {
+    "section": 7,
+    "id": "frontend/src/features/home/components/featured-banners.tsx:45:17",
+    "ru": "Подобрать тур",
+    "kk": "Тур таңдау"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:5:30",
+    "ru": "РК, г.Астана, ул. Сыганак, 47, офис 8, БЦ Zhambyl Tower",
+    "kk": "ҚР, Астана қ., Сығанақ көшесі, 47, 8-кеңсе, Zhambyl Tower БО"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:12:15",
+    "ru": "Del Mar Travel",
+    "kk": "Del Mar Travel"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:13:14",
+    "ru": "Премиальный подбор путешествий, отелей и индивидуальных маршрутов по всему миру.",
+    "kk": "Әлемнің түкпір-түкпіріне премиум деңгейдегі саяхаттар, қонақүйлер мен жеке бағыттар таңдаймыз."
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:14:67",
+    "ru": "Соцсети",
+    "kk": "Әлеуметтік желілер"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:23:15",
+    "ru": "Связь",
+    "kk": "Байланыс"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:24:38",
+    "ru": "+7 777 031 66 53",
+    "kk": "+7 777 031 66 53"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:25:38",
+    "ru": "+7 707 718 66 99",
+    "kk": "+7 707 718 66 99"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:26:54",
+    "ru": "delmartravel888@gmail.com",
+    "kk": "delmartravel888@gmail.com"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:29:15",
+    "ru": "Фактический адрес",
+    "kk": "Нақты мекенжай"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:33:54",
+    "ru": "Юридический адрес",
+    "kk": "Заңды мекенжай"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:34:14",
+    "ru": "РК, г. Астана, пр. Кабанбай Батыра, д. 13, ВП 28",
+    "kk": "ҚР, Астана қ., Қабанбай батыр даңғылы, 13-үй, ВП 28"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:59",
+    "ru": "Реквизиты",
+    "kk": "Деректемелер"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:76",
+    "ru": "ТОО «DEL MAR TRAVEL»",
+    "kk": "«DEL MAR TRAVEL» ЖШС"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:103",
+    "ru": "БИН: 220740028941",
+    "kk": "БСН: 220740028941"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:127",
+    "ru": "АО «Kaspi Bank»",
+    "kk": "«Kaspi Bank» АҚ"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:149",
+    "ru": "ИИК: KZ43722S000018027876 KZT",
+    "kk": "ЖСК: KZ43722S000018027876 KZT"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:36:185",
+    "ru": "БИК: CASPKZKA",
+    "kk": "БСК: CASPKZKA"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:38:54",
+    "ru": "Юридическая информация",
+    "kk": "Заңдық ақпарат"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:42:12",
+    "ru": "© Del Mar Travel",
+    "kk": "© Del Mar Travel"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:48:12",
+    "ru": "Instagram",
+    "kk": "Instagram"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:48:50",
+    "ru": "https://www.instagram.com/delmar_kz",
+    "kk": "https://www.instagram.com/delmar_kz"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:49:12",
+    "ru": "TikTok",
+    "kk": "TikTok"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:49:44",
+    "ru": "https://www.tiktok.com/@delmar_kz",
+    "kk": "https://www.tiktok.com/@delmar_kz"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:50:12",
+    "ru": "Telegram",
+    "kk": "Telegram"
+  },
+  {
+    "section": 2,
+    "id": "frontend/src/features/home/components/footer.tsx:50:48",
+    "ru": "https://t.me/+77077186699",
+    "kk": "https://t.me/+77077186699"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/destinations-menu.tsx:48:9",
+    "ru": "Направления",
+    "kk": "Бағыттар"
+  },
+  {
+    "section": 3,
+    "id": "frontend/src/features/home/components/destinations-menu.tsx:50:88",
+    "ru": "Страны",
+    "kk": "Елдер"
+  },
+  {
+    "section": 9,
+    "id": "frontend/src/features/home/components/tour-search-notice.tsx:6:60",
+    "ru": "Поиск тура",
+    "kk": "Тур іздеу"
+  },
+  {
+    "section": 9,
+    "id": "frontend/src/features/home/components/tour-search-notice.tsx:31:28",
+    "ru": "В разработке",
+    "kk": "Әзірленуде"
+  },
+  {
+    "section": 9,
+    "id": "frontend/src/features/home/components/tour-search-notice.tsx:32:66",
+    "ru": "Закрыть окно",
+    "kk": "Терезені жабу"
+  },
+  {
+    "section": 9,
+    "id": "frontend/src/features/home/components/tour-search-notice.tsx:32:81",
+    "ru": "×",
+    "kk": "×"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:12:11",
+    "ru": "Instagram",
+    "kk": "Instagram"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:12:49",
+    "ru": "https://www.instagram.com/delmar_kz",
+    "kk": "https://www.instagram.com/delmar_kz"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:13:11",
+    "ru": "TikTok",
+    "kk": "TikTok"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:13:43",
+    "ru": "https://www.tiktok.com/@delmar_kz",
+    "kk": "https://www.tiktok.com/@delmar_kz"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:14:11",
+    "ru": "Telegram",
+    "kk": "Telegram"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:14:47",
+    "ru": "https://t.me/+77077186699",
+    "kk": "https://t.me/+77077186699"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:15:11",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:24:37",
+    "ru": "Наш офис на карте",
+    "kk": "Кеңсеміз картада"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:25:109",
+    "ru": "Открыть в 2ГИС",
+    "kk": "2GIS картасында ашу"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:25:149",
+    "ru": "↗",
+    "kk": "↗"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:28:17",
+    "ru": "Расположение офиса Del Mar Travel в Астане",
+    "kk": "Астанадағы Del Mar Travel кеңсесінің орналасқан жері"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:29:16",
+    "ru": "https://widgets.2gis.com/widget?type=firmsonmap&options=${officeMapOptions}",
+    "kk": "https://widgets.2gis.com/widget?type=firmsonmap&options=${officeMapOptions}"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/contacts-page.tsx:36:40",
+    "ru": "Мы на связи",
+    "kk": "Бізбен байланысыңыз"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:12:72",
+    "ru": "Почему наши клиенты доверяют нам",
+    "kk": "Клиенттер бізге неге сенеді?"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:14:49",
+    "ru": "Del Mar Travel — туристическое агентство в Астане. Мы организуем семейный отдых, поездки вдвоём и индивидуальные путешествия. Подбираем отели, перелёты и трансферы, помогаем с визами и подготовкой к поездке.",
+    "kk": "Del Mar Travel — Астанадағы туристік агенттік. Отбасылық демалыс, жұптарға арналған және жеке сапарлар ұйымдастырамыз. Қонақүй, әуе рейсі мен трансфер таңдап, виза алуға және сапарға дайындалуға көмектесеміз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:15:54",
+    "ru": "Del Mar Travel в цифрах",
+    "kk": "Del Mar Travel сандармен"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:16:49",
+    "ru": "лет опыта",
+    "kk": "жылдық тәжірибе"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:16:67",
+    "ru": "15+",
+    "kk": "15+"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:17:49",
+    "ru": "стран для отдыха",
+    "kk": "демалуға болатын ел"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:17:74",
+    "ru": "30+",
+    "kk": "30+"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:18:49",
+    "ru": "организованных поездок",
+    "kk": "ұйымдастырылған сапар"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:18:80",
+    "ru": "10 000+",
+    "kk": "10 000+"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:21:47",
+    "ru": "Чем мы помогаем",
+    "kk": "Қандай көмек көрсетеміз?"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:23:21",
+    "ru": "Подбираем туры и отели с учётом ваших пожеланий.",
+    "kk": "Тілегіңізге сай тур мен қонақүй таңдаймыз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:24:21",
+    "ru": "Продумываем перелёты и трансферы.",
+    "kk": "Ұшу мен трансферді алдын ала жоспарлаймыз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:25:21",
+    "ru": "Помогаем с визами и подготовкой к поездке.",
+    "kk": "Виза алуға және сапарға дайындалуға көмектесеміз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:26:21",
+    "ru": "Остаёмся на связи во время путешествия.",
+    "kk": "Сапар кезінде байланыста боламыз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:30:47",
+    "ru": "Почему с нами удобно",
+    "kk": "Бізбен саяхаттау неге ыңғайлы?"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:32:21",
+    "ru": "Объясняем, почему рекомендуем именно этот отель.",
+    "kk": "Неліктен осы қонақүйді ұсынатынымызды түсіндіреміз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:33:21",
+    "ru": "Заранее рассказываем об особенностях маршрута и отдыха.",
+    "kk": "Бағыт пен демалыс ерекшеліктерін алдын ала айтамыз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:34:21",
+    "ru": "Продолжаем заниматься вашей поездкой после бронирования.",
+    "kk": "Брондағаннан кейін де сапарыңызды ұйымдастыруды жалғастырамыз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:36:52",
+    "ru": "Мы хотим, чтобы за следующим путешествием вы возвращались к людям, которые уже знают ваши предпочтения.",
+    "kk": "Келесі сапарыңызды да талғамыңызды білетін мамандарымызға сеніп тапсырсаңыз дейміз."
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:39:121",
+    "ru": "Написать в",
+    "kk": "Жазу:"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:39:164",
+    "ru": "WhatsApp",
+    "kk": "WhatsApp"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:39:212",
+    "ru": "↗",
+    "kk": "↗"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:40:18",
+    "ru": "или позвоните:",
+    "kk": "немесе қоңырау шалыңыз:"
+  },
+  {
+    "section": 10,
+    "id": "frontend/src/features/company/components/company-page.tsx:40:60",
+    "ru": "+7 777 031 66 53",
+    "kk": "+7 777 031 66 53"
   }
 ]

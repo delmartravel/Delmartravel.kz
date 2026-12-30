@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Footer } from "@/i18n/generated/kk/features/home/components/footer";
 import { Header } from "@/i18n/generated/kk/features/home/components/header";
 import "@/features/company/components/company-page.css";
-import { companyDetails, legalCopy, legalDocuments, legalLinks } from "@/i18n/generated/kk/features/legal/content";
+import { agencyNotice, companyDetails, legalCopy, legalDocuments, legalLinks } from "@/i18n/generated/kk/features/legal/content";
 import "@/features/legal/legal-page.css";
 
 type LegalSlug = keyof typeof legalDocuments | "company-details";
@@ -48,6 +48,7 @@ export async function LegalPage({ slug, searchParams }: LegalPageProps & { slug:
             ))}
           </article>
         ) : (
+          <>
           <dl className="legal-details">
             {companyDetails.fields.map((field) => (
               <div key={field.label.ru}>
@@ -58,6 +59,8 @@ export async function LegalPage({ slug, searchParams }: LegalPageProps & { slug:
               </div>
             ))}
           </dl>
+          <p>{agencyNotice[language]}</p>
+          </>
         )}
         <nav className="legal-related" aria-label={language === "kk" ? "Заңдық ақпарат" : "Заңдық ақпарат"}>
           {legalLinks.filter(({ href }) => href !== `/kk${pathname}`).map(({ href, label }) => (

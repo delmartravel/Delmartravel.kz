@@ -1,3 +1,4 @@
+import { personalTour } from "@/lib/whatsapp";
 import { CompanyPartners } from "./company-partners";
 
 import { CompanyPageShell } from "./company-page-shell";
@@ -35,7 +36,7 @@ export function CompanyPage() {
               <p className="company-about-purpose">Мы хотим, чтобы за следующим путешествием вы возвращались к людям, которые уже знают ваши предпочтения.</p>
             </section>
             <div className="company-about-contact">
-              <a className="company-about-whatsapp" href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer"><span>Написать в <span className="whatsapp-name">WhatsApp</span></span> <span aria-hidden="true">↗</span></a>
+              <a className="company-about-whatsapp" href={personalTour} target="_blank" rel="noopener noreferrer"><span>Написать в <span className="whatsapp-name">WhatsApp</span></span> <span aria-hidden="true">↗</span></a>
               <p>или позвоните: <a href="tel:+77770316653">+7 777 031 66 53</a></p>
             </div>
             <CompanyPartners />

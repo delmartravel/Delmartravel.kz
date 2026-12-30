@@ -1,3 +1,4 @@
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
 import ScrollableCardStack from "@/i18n/generated/kk/components/smoothui/scrollable-card-stack/index";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 
@@ -31,6 +32,28 @@ export function Destinations() {
   );
 }
 
+export function TravelApproach() {
+  return (
+    <section className="travel-approach" aria-labelledby="travel-approach-title">
+      <h2 id="travel-approach-title">{"Саяхатқа деген көзқарасымыз"}</h2>
+      <div>
+        <article>
+          <h3>{"Жеке таңдау"}</h3>
+          <p>{"Сіздің тілектеріңізді, демалыс стиліңізді және бюджетіңізді ескереміз."}</p>
+        </article>
+        <article>
+          <h3>{"Сарапшылық көзқарас"}</h3>
+          <p>{"Дұрыс таңдау жасауға көмектесу үшін қонақүйлер мен ұсыныстарды салыстырамыз."}</p>
+        </article>
+        <article>
+          <h3>{"Әрбір ұсақ-түйекке көңіл бөлу"}</h3>
+          <p>{"Сапарды жоспарлаудан бастап үйге оралғанға дейін сізге қолдау көрсетеміз."}</p>
+        </article>
+      </div>
+    </section>
+  );
+}
+
 export function FinalCta() {
   return (
     <section id="contacts" className="final-cta">
@@ -39,7 +62,7 @@ export function FinalCta() {
         <div className="final-cta__aside">
           <p>{"Бізге жазыңыз — сапар күндеріңізге, бюджетіңізге және демалыс стиліңізге сай бірнеше нұсқа ұсынамыз."}</p>
           <a
-            href="https://wa.me/77770316653"
+            href={personalTour}
             target="_blank"
             rel="noopener noreferrer"
             className="final-cta__action"

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { legalLinks } from "@/features/legal/content";
 import "./footer.css";
 
-const officeAddress = "РК, г.Астана, ул. Сыганак, 47, офис 8, БЦ Zhambyl Tower";
+export const officeAddress = "РК, г.Астана, ул. Сыганак, 47, офис 8, БЦ Zhambyl Tower";
 
 export function Footer() {
   return (
@@ -33,7 +33,7 @@ export function Footer() {
           <h4 className="footer-legal-address-title">Юридический адрес</h4>
           <p>РК, г. Астана, пр. Кабанбай Батыра, д. 13, ВП 28</p>
         </div>
-        <div className="footer-col footer-requisites"><h4>Реквизиты</h4><p>ТОО «DEL MAR TRAVEL»</p><p>БИН: 220740028941</p><p>АО «Kaspi Bank»</p><p>ИИК: KZ43722S000018027876 KZT</p><p>БИК: CASPKZKA</p></div>
+        <div className="footer-col footer-requisites"><h4>Реквизиты</h4><p>ТОО «DEL MAR TRAVEL»</p><p>БИН: 220740028941</p><p>АО «Kaspi Bank»</p><p>ИИК: KZ43722S000018027876 KZT</p><p>БИК: CASPKZKA</p><p>Уведомление № KZ25UWG00006176</p></div>
       </div>
       <nav className="footer-legal-links" aria-label="Юридическая информация">
         {legalLinks.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}

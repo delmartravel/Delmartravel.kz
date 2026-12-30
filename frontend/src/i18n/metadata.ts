@@ -1,9 +1,7 @@
-import type { Metadata } from "next";
-
 type Language = "ru" | "kk";
 const site = "https://delmartravel.kz";
 
-export function localizedAlternates(path: string, language: Language): Metadata["alternates"] {
+export function localizedAlternates(path: string, language: Language) {
   const russian = site + path;
   const kazakh = site + "/kk" + (path === "/" ? "" : path);
   return {

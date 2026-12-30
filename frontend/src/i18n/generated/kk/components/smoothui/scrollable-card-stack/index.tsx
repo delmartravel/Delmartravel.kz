@@ -3,9 +3,6 @@
 /* eslint-disable @next/next/no-img-element */
 
 import { cn } from "@/lib/utils";
-import { ShinyButton } from "@/components/ui/shiny-button";
-import { TextAnimate } from "@/components/ui/text-animate";
-import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { useCallback, useRef, useState } from "react";
 
@@ -132,7 +129,7 @@ const ScrollableCardStack: React.FC<ScrollableCardStackProps> = ({
   return (
     <section
       aria-atomic="true"
-      aria-label={"Айналдыруға болатын карточкалар"}
+      aria-label={"Бағыттар"}
       aria-live="polite"
       className={cn("relative mx-auto h-fit w-fit min-w-[300px]", className)}
       data-card-hovered={hoveredIndex === currentIndex}
@@ -228,7 +225,7 @@ const ScrollableCardStack: React.FC<ScrollableCardStackProps> = ({
                 <div className="relative w-full flex-1 overflow-hidden">
                   {/* Image */}
                   <img
-                    alt={item.name}
+                    alt=""
                     className="absolute inset-0 h-full w-full object-cover"
                     decoding="async"
                     draggable={false}
@@ -253,40 +250,15 @@ const ScrollableCardStack: React.FC<ScrollableCardStackProps> = ({
           {`${items.length} бағыттың ішінен таңдалғаны — №${currentIndex + 1}. Ауыстыру үшін түймелерді пайдаланыңыз.`}
         </div>
       </div>
-      {showControls ? (
-        <div className="directions-stack__controls" aria-label={"Бағыттарды басқару"}>
-          <div className="directions-stack__identity" aria-live="polite">
-            <strong>
-              <TextAnimate
-                key={items[currentIndex]?.id}
-                as="span"
-                animation="blurInUp"
-                by="word"
-                className="directions-stack__country-name"
-                delay={0}
-                duration={0.38}
-                once
-                startOnView={false}
-              >
-                {items[currentIndex]?.name ?? ""}
-              </TextAnimate>
-            </strong>
-          </div>
-          <div className="directions-stack__actions">
-            <div className="directions-stack__arrows">
-              <ShinyButton className="directions-stack__arrow" type="button" aria-label={"Алдыңғы бағыт"} onClick={() => selectCard(currentIndex - 1)}>
-                <ArrowLeft aria-hidden="true" />
-              </ShinyButton>
-              <ShinyButton className="directions-stack__arrow" type="button" aria-label={"Келесі бағыт"} onClick={() => selectCard(currentIndex + 1)}>
-                <ArrowRight aria-hidden="true" />
-              </ShinyButton>
-            </div>
-            <ShinyButton className="directions-stack__open" type="button" aria-label={`Бағытқа өту — ${items[currentIndex]?.name}`} onClick={() => window.location.assign(items[currentIndex]?.href)}>
-              <span>{"Өту"}</span>
-            </ShinyButton>
-          </div>
+      {showControls && (
+        <div className="directions-stack__countries" aria-label="Бағыттар">
+          {items.map((item, index) => (
+            <button key={item.id} type="button" aria-pressed={index === currentIndex} onClick={() => selectCard(index)}>
+              {item.name}
+            </button>
+          ))}
         </div>
-      ) : null}
+      )}
     </section>
   );
 };

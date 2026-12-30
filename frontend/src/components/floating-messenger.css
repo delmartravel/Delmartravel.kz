@@ -15,7 +15,7 @@
 }
 
 .floating-messenger__trigger {
-  background: var(--brand-green);
+  background: var(--brand-green, #07594f);
   color: #fff;
   display: grid;
   place-items: center;
@@ -28,7 +28,7 @@
   cursor: pointer;
 }
 
-.floating-messenger__trigger:hover { background: color-mix(in srgb, var(--brand-green) 88%, white); color: #fff; }
+.floating-messenger__trigger:hover { background: color-mix(in srgb, #07594f 85%, black); color: #fff; }
 .floating-messenger__trigger i { color: #fff; }
 
 .floating-messenger__panel {

@@ -1,5 +1,6 @@
 "use client";
 
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
 import { useEffect, useRef } from "react";
 
 import { TextAnimate } from "@/components/ui/text-animate";
@@ -129,14 +130,14 @@ export function Hero() {
       <div className="home-hero__main">
         <div className="hero-content">
           <p className="eyebrow">{"Саяхатты жеке таңдау"}</p>
-          <h1>
+          <h1 aria-label={"Есте сақталатын саяхаттар."}>
             <em><TextAnimate as="span" by="word" animation="blurInUp" delay={0.08} duration={0.46} once startOnView={false} className="hero-title-animated">{"Есте"}</TextAnimate></em>
             <span><TextAnimate as="span" by="word" animation="blurInUp" delay={0.24} duration={0.52} once startOnView={false} className="hero-title-animated">{"сақталатын"}</TextAnimate></span>
             <strong><TextAnimate as="span" by="word" animation="blurInUp" delay={0.44} duration={0.46} once startOnView={false} className="hero-title-animated">{"саяхаттар."}</TextAnimate></strong>
           </h1>
           <p className="hero-text">{"Өмір салтыңызға сай демалыс таңдаймыз: премиум курорттар мен виллалардан бастап отбасылық саяхаттар мен жеке маршруттарға дейін."}</p>
           <div className="hero-actions">
-            <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="button button-outline">
+            <a href={personalTour} target="_blank" rel="noopener noreferrer" className="button button-outline">
               <span className="text-sm tracking-wide uppercase dark:font-light">{"Ұсыныстар алу"}</span>
             </a>
           </div>

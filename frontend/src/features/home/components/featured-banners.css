@@ -61,7 +61,7 @@
   transform-origin: 53% 100%;
 }
 
-.legacy-home .hotel-preview__body a {
+.legacy-home .hotel-preview__booking {
   padding: 10px 18px;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -89,21 +89,112 @@
   padding: clamp(16px, 2vw, 28px);
   background: linear-gradient(180deg, transparent 28%, rgb(6 18 32 / 60%) 63%, rgb(6 18 32 / 94%) 100%);
 }
+.legacy-home .hotel-preview { container-type: inline-size; }
 .legacy-home .hotel-preview__body h3 {
   margin: 0;
   color: #fff;
   font: 500 clamp(23px, 2vw, 31px)/1.13 var(--serif);
   text-wrap: balance;
+  white-space: nowrap;
+  max-width: 100%;
 }
+.legacy-home .hotel-preview__body h3 a.hotel-preview__details { text-transform: none; }
 .legacy-home .hotel-preview__body p { margin: 0; color: #e8f3fe; font-size: 14px; line-height: 1.4; }
+.legacy-home .hotel-preview__body .hotel-preview__advantages { font-size: 13px; color: #fff; }
 .legacy-home .hotel-preview__body :is(h3, p) { text-shadow: 0 1px 5px rgb(6 18 32 / 80%); }
-.legacy-home .hotel-preview__body a {
+.legacy-home .hotel-preview__booking {
+  position: relative;
+  z-index: 1;
   margin-top: 6px;
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  background: #e8f3fe;
-  color: #061220;
+  background: #c5965e;
+  color: #fff;
 }
-.legacy-home .hotel-preview__body a:hover { background: #fff; }
+.legacy-home .hotel-preview__booking:hover { filter: brightness(.9); }
 .legacy-home .hotel-preview__body a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+.hotel-preview__details::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.hotel-countries, .hotel-dots {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hotel-countries { margin-bottom: 24px; }
+.hotel-countries button, .hotel-arrow {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--foreground);
+  cursor: pointer;
+  padding: 10px 18px;
+}
+
+.hotel-countries button[aria-pressed="true"], .hotel-arrow:hover {
+  background: #061220;
+  color: #fff;
+}
+
+.hotel-collection { position: relative; }
+.hotel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 8px;
+}
+.hotel-arrow--previous { right: calc(100% + 10px); }
+.hotel-arrow--next { left: calc(100% + 10px); }
+.hotel-dots { margin-top: 16px; gap: 0; }
+.hotel-dots button {
+  display: grid;
+  place-items: center;
+  height: 40px;
+  width: 32px;
+  cursor: pointer;
+}
+.hotel-dots button::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+}
+.hotel-dots button[aria-pressed="true"]::before { background: #061220; }
+
+@media (max-width: 1150px) {
+  .hotel-collection {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    row-gap: 16px;
+  }
+  .hotel-collection .excursion-grid { grid-column: 1 / -1; grid-row: 1; min-width: 0; }
+  .hotel-arrow { position: static; transform: none; grid-row: 2; }
+  .hotel-arrow--next { grid-column: 3; }
+  .hotel-arrow--previous { justify-self: end; }
+  .hotel-arrow--next { justify-self: start; }
+  .hotel-dots { grid-column: 2; grid-row: 2; margin: 0 8px; }
+}
+
+@media (max-width: 900px) {
+  .hotel-collection .hotel-preview:last-child { grid-column: 1 / -1; aspect-ratio: auto; }
+}
+
+@media (max-width: 600px) {
+  .hotel-collection .excursion-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .hotel-collection .hotel-preview { aspect-ratio: auto; min-height: 270px; }
+  .hotel-countries { gap: 5px; }
+  .hotel-countries button { padding: 8px 10px; font-size: 13px; }
+  .hotel-preview__body { padding: 12px 9px; gap: 5px; }
+  .legacy-home .hotel-preview__body h3 { font-size: clamp(16px, 4.5vw, 21px); overflow-wrap: anywhere; }
+  .legacy-home .hotel-preview__body p, .legacy-home .hotel-preview__body .hotel-preview__advantages { font-size: 12px; }
+  .legacy-home .hotel-preview__booking { padding: 8px 10px; font-size: 11px; text-align: center; }
+  .hotel-dots button { width: 24px; }
+}

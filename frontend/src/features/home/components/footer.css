@@ -187,6 +187,7 @@
 #footer-contacts .footer-bottom p:first-child { font-size: 14px; }
 
 #footer-contacts .footer-legal-address-title { margin-top: 20px; }
+#footer-contacts a[href^="tel:"] { display: block; }
 
 #footer-contacts .footer-legal-links {
   display: flex;

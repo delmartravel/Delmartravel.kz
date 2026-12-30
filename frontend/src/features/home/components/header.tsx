@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 
+import { personalTour } from "@/lib/whatsapp";
 import "./header.css";
 
 import Link from "next/link";
@@ -11,12 +12,13 @@ import { WhatsAppIcon } from "./whatsapp-icon";
 import { Wordmark } from "./wordmark";
 import { TourSearchNotice } from "./tour-search-notice";
 
+
 export function Header({ variant = "default" }: { variant?: "default" | "home" }) {
   return (
     <header className={`header delmar-header${variant === "home" ? " home-header delmar-header--home" : " delmar-header--surface"}`}>
       <div className="logo-orb"><img src="/assets/logos/logo.jpg" alt="Del Mar Travel" /></div>
       <div className="header-glass">
-        <div className="logo"><Wordmark /></div>
+        <Link className="logo" href="/" aria-label="Del Mar Travel"><Wordmark /></Link>
         <nav className="menu" aria-label="Главная навигация">
           <Link href="/">Главная</Link>
           <DestinationsMenu />
@@ -28,7 +30,7 @@ export function Header({ variant = "default" }: { variant?: "default" | "home" }
           <LanguageSwitch />
 
 
-          <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" className="header-button">
+          <a href={personalTour} target="_blank" rel="noopener noreferrer" className="header-button">
             <WhatsAppIcon />WhatsApp
           </a>
         </div>

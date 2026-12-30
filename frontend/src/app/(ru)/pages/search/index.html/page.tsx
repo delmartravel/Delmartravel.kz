@@ -1,9 +1,5 @@
-import { SearchPage } from "@/features/search/components/search-page";
-
-export const metadata = { title: "Поиск тура", alternates: localizedAlternates("/pages/search", "ru") };
+import { redirect } from "next/navigation";
 
 export default function Page() {
-  return <SearchPage />;
+  redirect("/pages/search");
 }
-
-import { localizedAlternates } from "@/i18n/metadata";

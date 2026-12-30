@@ -1,11 +1,12 @@
 "use client";
 
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
 import { useEffect, useId, useRef, useState } from "react";
 
 import "@/components/floating-messenger.css";
 
 const contactLinks = [
-  { name: "WhatsApp", href: "https://wa.me/77770316653", icon: "whatsapp" },
+  { name: "WhatsApp", href: personalTour, icon: "whatsapp" },
   { name: "Telegram", href: "https://t.me/+77077186699", icon: "telegram" },
   { name: "Instagram", href: "https://www.instagram.com/delmar_kz", icon: "instagram" },
   { name: "TikTok", href: "https://www.tiktok.com/@delmar_kz", icon: "tiktok" },

@@ -1,5 +1,6 @@
 "use client";
 
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
@@ -8,11 +9,10 @@ import { companyNavigation } from "@/i18n/generated/kk/features/company/navigati
 import { WhatsAppIcon } from "@/features/home/components/whatsapp-icon";
 import { TourSearchNotice } from "@/i18n/generated/kk/features/home/components/tour-search-notice";
 
-const languages = ["RU", "KZ", "EN"] as const;
+
 
 export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
-  const [language, setLanguage] = useState<(typeof languages)[number]>("RU");
   const isMounted = useSyncExternalStore(
     () => () => undefined,
     () => true,
@@ -74,7 +74,7 @@ export function MobileMenu() {
       {isMounted && createPortal(
         <div className={`home-mobile-menu${isOpen ? " is-open" : ""}`} aria-hidden={!isOpen} inert={!isOpen}>
           <button className="home-mobile-menu__overlay" type="button" aria-label={"Мәзірді жабу"} onClick={close} />
-          <aside id="home-mobile-drawer" className="home-mobile-menu__drawer" role="dialog" aria-modal="true" aria-label="Навигация">
+          <aside id="home-mobile-drawer" className="home-mobile-menu__drawer" role="dialog" aria-modal="true" aria-label={"Навигация мәзірі"}>
             <div className="home-mobile-menu__top">
               <span>{"Мәзір"}</span>
               <button ref={closeButtonRef} type="button" className="home-mobile-menu__close" aria-label={"Мәзірді жабу"} onClick={close}>
@@ -86,7 +86,7 @@ export function MobileMenu() {
               <Link href="/kk" onClick={close}>{"Басты бет"}</Link>
               <Link href="/kk#formats" prefetch={false} onClick={close}>{"Бағыттар"}</Link>
               <TourSearchNotice mobile />
-              <TourSearchNotice mobile label="Экскурсии" />
+              <TourSearchNotice mobile label={"Экскурсиялар"} />
               <details className="home-mobile-menu__company">
                 <summary>{"Біз туралы"}</summary>
                 <div className="home-mobile-menu__company-links">
@@ -97,26 +97,13 @@ export function MobileMenu() {
                   ))}
                 </div>
               </details>
-              <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" onClick={close}>
+              <a href={personalTour} target="_blank" rel="noopener noreferrer" onClick={close}>
                 <WhatsAppIcon />
                 <span>WhatsApp</span>
               </a>
             </nav>
 
             <div className="home-mobile-menu__footer">
-              <div className="home-mobile-menu__languages" aria-label={"Тілді таңдау"}>
-                {languages.map((item) => (
-                  <button
-                    key={item}
-                    type="button"
-                    className={language === item ? "active" : ""}
-                    aria-pressed={language === item}
-                    onClick={() => setLanguage(item)}
-                  >
-                    {item}
-                  </button>
-                ))}
-              </div>
               <LanguageSwitch />
             </div>
           </aside>

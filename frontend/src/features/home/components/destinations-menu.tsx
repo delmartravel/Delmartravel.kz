@@ -49,7 +49,7 @@ export function DestinationsMenu() {
       </button>
       <div id="destinations-navigation" className="menu-destinations__list" aria-label="Страны" aria-hidden={!isOpen} inert={!isOpen}>
         {navigationCountries.map(([slug, name]) => (
-          <Link key={slug} href={`/pages/${slug}/index.html`} onClick={() => setIsOpen(false)}>{name}</Link>
+          <Link key={slug} href={`/pages/${slug}`} onClick={() => setIsOpen(false)}>{name}</Link>
         ))}
       </div>
     </div>

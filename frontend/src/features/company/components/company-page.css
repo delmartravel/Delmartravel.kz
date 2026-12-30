@@ -328,6 +328,7 @@
 
 @media (max-width: 600px) {
   .company-partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .company-partner-grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .company-partner-card { border-radius: 14px; }
   .company-partner-card .company-partner-logo { height: 88px; }
 }
@@ -344,6 +345,17 @@
 .company-social-button--tiktok i::before { color: #f3efea; filter: drop-shadow(-1px -1px 0 #25d6cf) drop-shadow(1px 1px 0 #ef4164); }
 .company-social-button--telegram i { color: #54b4e1; }
 .company-social-button--whatsapp i { color: #50cf87; }
+.company-contact-details {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0 28px;
+  overflow-wrap: anywhere;
+}
+.company-contact-details a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .company-social-button:hover { color: #fff; }
 .company-social-button:focus-visible { outline: 2px solid var(--ring); outline-offset: 5px; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .company-social-button:hover { transform: translateX(4px); } }

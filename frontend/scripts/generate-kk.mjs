@@ -2,7 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 import ts from "typescript";
 
-const root = "src";
 const output = "src/i18n/generated/kk";
 const records = JSON.parse(fs.readFileSync("src/i18n/ru-kk.json", "utf8"));
 const read = (file) => fs.readFileSync(file, "utf8");
@@ -71,7 +70,6 @@ function localizeCountryLinks(node, slug) {
 for (const [slug, country] of Object.entries(countries)) localizeCountryLinks(country.tree, slug);
 const byFile = new Map();
 for (const row of records) {
-  if (/\/header\.tsx:29:(44|62|80)$/.test(row.id)) continue; // Replaced by the shared RU/KK switch.
   const match = row.id.match(/^frontend\/(.+):(\d+):(\d+)$/);
   if (!match) continue;
   const list = byFile.get(match[1]) ?? [];
@@ -189,6 +187,8 @@ for (const [file, imports] of graph) {
   for (const edit of [...edits.values()].sort((x, y) => y.start - x.start)) {
     translated = translated.slice(0, edit.start) + edit.value + translated.slice(edit.end);
   }
+  if (file === "src/lib/whatsapp.ts") translated = translated.replace('= "ru";', '= "kk";');
+  if (file === "src/features/home/components/footer.tsx") translated = translated.replace("agencyNotice.ru", "agencyNotice.kk");
   if (file.endsWith("/legal-page.tsx")) {
     translated = translated
       .replace('href={`${pathname}?lang=kk`}', 'href={`/kk${pathname}`}')

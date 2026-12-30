@@ -1,3 +1,4 @@
+import { personalTour } from "@/i18n/generated/kk/lib/whatsapp";
 import { CompanyPartners } from "@/i18n/generated/kk/features/company/components/company-partners";
 
 import { CompanyPageShell } from "@/i18n/generated/kk/features/company/components/company-page-shell";
@@ -35,7 +36,7 @@ export function CompanyPage() {
               <p className="company-about-purpose">{"Келесі сапарыңызды да талғамыңызды білетін мамандарымызға сеніп тапсырсаңыз дейміз."}</p>
             </section>
             <div className="company-about-contact">
-              <a className="company-about-whatsapp" href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer"><span>{"Жазу: "}<span className="whatsapp-name">WhatsApp</span></span> <span aria-hidden="true">↗</span></a>
+              <a className="company-about-whatsapp" href={personalTour} target="_blank" rel="noopener noreferrer"><span>{"Жазу: "}<span className="whatsapp-name">WhatsApp</span></span> <span aria-hidden="true">↗</span></a>
               <p>{"немесе қоңырау шалыңыз: "}<a href="tel:+77770316653">+7 777 031 66 53</a></p>
             </div>
             <CompanyPartners />

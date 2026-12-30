@@ -632,7 +632,71 @@ html:not(.dark) .legacy-home .why-us.why-story {
 
 .legacy-home .reviews-marquee-section__lanes {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
+}
+
+.legacy-home .reviews-marquee > div {
+  position: relative;
+  display: flex;
+  width: max-content;
+  gap: var(--gap);
+}
+
+.legacy-home .reviews-marquee:focus-within {
+  mask-image: none;
+}
+
+.legacy-home .reviews-toggle {
+  justify-self: end;
+  margin-right: var(--home-gutter);
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .legacy-home .reviews-toggle { display: none; }
+}
+
+.legacy-home .travel-approach {
+  max-width: 1460px;
+  margin: auto;
+  padding: clamp(36px, 5vw, 72px) var(--home-gutter);
+  color: var(--foreground);
+}
+
+.legacy-home .travel-approach h2 {
+  margin-bottom: 32px;
+  font: 500 clamp(32px, 4vw, 54px)/1.1 var(--serif);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.legacy-home .travel-approach > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.legacy-home .travel-approach article {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
+.legacy-home .travel-approach h3 {
+  font: 500 clamp(22px, 2vw, 30px)/1.2 var(--serif);
+  margin-bottom: 10px;
+}
+
+.legacy-home .travel-approach p {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+@media (max-width: 700px) {
+  .legacy-home .travel-approach > div { grid-template-columns: 1fr; }
 }
 
 .legacy-home .reviews-marquee {
@@ -677,6 +741,19 @@ html:not(.dark) .legacy-home .why-us.why-story {
 .legacy-home .travel-review-card__head {
   display: grid;
   gap: 6px;
+}
+
+.legacy-home .travel-review-card__rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font: 700 13px/1 var(--sans);
+}
+
+.legacy-home .travel-review-card__rating span {
+  color: #ffc629;
+  letter-spacing: 2px;
 }
 
 .legacy-home .travel-review-card__head strong {
@@ -1818,7 +1895,7 @@ html:not(.dark) .legacy-home .why-us.why-story {
 .legacy-home .directions-scene__heading h2 {
   max-width: 760px;
   margin: 0;
-  color: #cbbda3;
+  color: #c5965e;
   font-family: var(--serif);
   font-size: clamp(42px, 5.4vw, 78px);
   font-weight: 500;
@@ -1854,6 +1931,56 @@ html:not(.dark) .legacy-home .why-us.why-story {
   --directions-card-width: calc(clamp(680px, 49vw, 780px) - 24px);
   --directions-card-height: clamp(382px, 27.5vw, 438px);
   max-width: 100%;
+  width: 100%;
+}
+
+.legacy-home .directions-stack__countries {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  justify-content: safe center;
+  gap: 6px;
+  width: 100%;
+  margin: -24px auto 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.legacy-home .directions-stack__countries button {
+  flex: 0 0 auto;
+  padding: 9px 14px;
+  border: 1px solid var(--brand-green, #07594f);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--brand-green, #07594f);
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.legacy-home .directions-stack__countries button[aria-pressed="true"],
+.legacy-home .directions-stack__countries button:hover,
+.legacy-home .directions-stack__countries button:focus-visible {
+  background: var(--brand-green, #07594f);
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .legacy-home .directions-stack__countries {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: -32px;
+    overflow: visible;
+  }
+
+  .legacy-home .directions-stack__countries button {
+    flex: 0 0 calc((100% - 20px) / 5);
+    min-width: 0;
+    padding: 8px 2px;
+    font-size: clamp(9px, 2.4vw, 12px);
+  }
 }
 
 .legacy-home .directions-stack > [role="application"] {

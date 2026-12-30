@@ -1,3 +1,4 @@
+import { personalTour } from "@/lib/whatsapp";
 import ScrollableCardStack from "@/components/smoothui/scrollable-card-stack";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 
@@ -22,10 +23,32 @@ export function Destinations() {
               id: slug,
               name,
               image: `/assets/images/directions/${slug}.webp`,
-              href: `/pages/${slug}/index.html`,
+              href: `/pages/${slug}`,
             }))}
           />
         </div>
+      </div>
+    </section>
+  );
+}
+
+export function TravelApproach() {
+  return (
+    <section className="travel-approach" aria-labelledby="travel-approach-title">
+      <h2 id="travel-approach-title">Наш подход к путешествиям</h2>
+      <div>
+        <article>
+          <h3>Персональный подбор</h3>
+          <p>Учитываем ваши пожелания, стиль отдыха и бюджет.</p>
+        </article>
+        <article>
+          <h3>Экспертный подход</h3>
+          <p>Сравниваем отели и предложения, помогая сделать правильный выбор.</p>
+        </article>
+        <article>
+          <h3>Забота о деталях</h3>
+          <p>Сопровождаем вас от планирования до возвращения домой.</p>
+        </article>
       </div>
     </section>
   );
@@ -39,7 +62,7 @@ export function FinalCta() {
         <div className="final-cta__aside">
           <p>Напишите нам — подберём несколько вариантов под ваши даты, бюджет и стиль отдыха.</p>
           <a
-            href="https://wa.me/77770316653"
+            href={personalTour}
             target="_blank"
             rel="noopener noreferrer"
             className="final-cta__action"

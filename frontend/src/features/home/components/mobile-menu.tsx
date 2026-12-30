@@ -1,5 +1,6 @@
 "use client";
 
+import { personalTour } from "@/lib/whatsapp";
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
@@ -8,11 +9,10 @@ import { companyNavigation } from "@/features/company/navigation";
 import { WhatsAppIcon } from "./whatsapp-icon";
 import { TourSearchNotice } from "./tour-search-notice";
 
-const languages = ["RU", "KZ", "EN"] as const;
+
 
 export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
-  const [language, setLanguage] = useState<(typeof languages)[number]>("RU");
   const isMounted = useSyncExternalStore(
     () => () => undefined,
     () => true,
@@ -97,26 +97,13 @@ export function MobileMenu() {
                   ))}
                 </div>
               </details>
-              <a href="https://wa.me/77770316653" target="_blank" rel="noopener noreferrer" onClick={close}>
+              <a href={personalTour} target="_blank" rel="noopener noreferrer" onClick={close}>
                 <WhatsAppIcon />
                 <span>WhatsApp</span>
               </a>
             </nav>
 
             <div className="home-mobile-menu__footer">
-              <div className="home-mobile-menu__languages" aria-label="Выбор языка">
-                {languages.map((item) => (
-                  <button
-                    key={item}
-                    type="button"
-                    className={language === item ? "active" : ""}
-                    aria-pressed={language === item}
-                    onClick={() => setLanguage(item)}
-                  >
-                    {item}
-                  </button>
-                ))}
-              </div>
               <LanguageSwitch />
             </div>
           </aside>

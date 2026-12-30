@@ -3,8 +3,10 @@
   align-items: center;
   gap: 4px;
   padding: 3px;
-  border: 1px solid currentColor;
+  border: 1px solid var(--brand-green, #07594f);
   border-radius: 999px;
+  background: #e8f2f8;
+  color: var(--brand-green, #07594f);
   font: 600 12px/1.2 var(--sans, sans-serif);
 }
 .delmar-language-switch a {
